@@ -1,11 +1,12 @@
 {
-  "at": "2026-11-28T15:37:13.063Z",
-  "kept": 197,
+  "at": "2026-11-29T15:39:07.576Z",
+  "kept": 199,
   "duplicates": 5,
   "statuses": {
-    "working": 11,
-    "blocked": 4,
-    "empty": 1
+    "working": 12,
+    "blocked": 1,
+    "empty": 2,
+    "quiet": 1
   },
   "sources": [
     {
@@ -14,7 +15,7 @@
       "status": "working",
       "ok": true,
       "count": 382,
-      "kept": 47,
+      "kept": 46,
       "error": null
     },
     {
@@ -29,11 +30,11 @@
     {
       "id": "brock-libraries",
       "name": "Brock Township Public Library",
-      "status": "blocked",
-      "ok": false,
+      "status": "empty",
+      "ok": true,
       "count": 0,
       "kept": 0,
-      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
+      "error": null
     },
     {
       "id": "brock-library-guide",
@@ -41,17 +42,17 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 48,
+      "kept": 45,
       "error": null
     },
     {
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
-      "status": "blocked",
-      "ok": false,
-      "count": 0,
-      "kept": 0,
-      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
+      "status": "working",
+      "ok": true,
+      "count": 10,
+      "kept": 10,
+      "error": null
     },
     {
       "id": "uxbridge-library",
@@ -67,8 +68,8 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 53,
-      "kept": 18,
+      "count": 46,
+      "kept": 17,
       "error": null,
       "filtered": 9
     },
@@ -95,28 +96,28 @@
       "name": "The Uxbridge Cosmos",
       "status": "working",
       "ok": true,
-      "count": 38,
-      "kept": 10,
+      "count": 35,
+      "kept": 9,
       "error": null
     },
     {
       "id": "lsrca",
       "name": "Lake Simcoe Region Conservation Authority",
-      "status": "blocked",
-      "ok": false,
-      "count": 0,
+      "status": "quiet",
+      "ok": true,
+      "count": 10,
       "kept": 0,
-      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
+      "error": null
     },
     {
       "id": "oak-ridges-trail",
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 14,
-      "kept": 7,
+      "count": 12,
+      "kept": 6,
       "error": null,
-      "filtered": 7
+      "filtered": 6
     },
     {
       "id": "ontario-conservation-areas",
@@ -132,8 +133,8 @@
       "name": "Theatre on the Ridge",
       "status": "working",
       "ok": true,
-      "count": 10,
-      "kept": 10,
+      "count": 9,
+      "kept": 9,
       "error": null
     },
     {

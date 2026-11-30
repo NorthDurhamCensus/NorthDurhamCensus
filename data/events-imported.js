@@ -3,7 +3,7 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-11-29T15:39:07.576Z by tools/fetch-events.mjs
+// Generated 2026-11-30T19:23:16.128Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
@@ -579,66 +579,6 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2026-11-29-td_ZMpdm8D",
-    "title": "Uxbridge - Brock Tract (Brock Rd.) Moderate - Barb Anderson (Sun, November 29, 2026)",
-    "date": "2026-11-29",
-    "time": "9:30am",
-    "location": "",
-    "description": "Members only hike. Pre-registration is mandatory. After the hike we will drive to t he Goodwood Community Centre in time for ORTA’S Annual Holiday Part y. ORTA Map 5; ~8km; 2 hrs; Moderate pace; Arrive at 9:15 am for a 9:30 am start. Be prepared with proper footwear and adequate water. Wilder is quite hilly. Meet at the Brock Tract parking lot on the east side of Durham 1/Brock Rd., approximately…",
-    "category": "Outdoors",
-    "tags": [
-      "Free",
-      "Registration required"
-    ],
-    "url": "https://members.oakridgestrail.org/event-6907915",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2026-11-29-Pd3frlWxt9",
-    "title": "Uxbridge - North Walker Woods, 23rd Anniversary Hike, Slow-Moderate, Brian & Wilma Millage (Sun, November 29, 2026)",
-    "date": "2026-11-29",
-    "time": "9:00am",
-    "location": "",
-    "description": "This is a unique annual hike as we celebrate our forest wedding, way back on Dec. 3, 2003, when over 70 ORTA friends and family met for our marriage in the woods. Each year we invite ORTA members and guests to join us for a walk on some of our favourite forest trails as we trek to the pond where the ceremony was held. We provide a drink and a treat, reflect on the many years we have hiked with…",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://members.oakridgestrail.org/event-6907650",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2026-11-29-f0lA7DnZQt",
-    "title": "Uxbridge - North Walker Woods, 23rd Anniversary Hike, slow, Noel Bain (Sun, November 29, 2026)",
-    "date": "2026-11-29",
-    "time": "9:00am",
-    "location": "",
-    "description": "Please note that Noel Bain will lead a slow paced hike at the same time. This is a unique annual hike as we celebrate our forest wedding, way back on Dec. 3, 2003, when over 70 ORTA friends and family met for our marriage in the woods. Each year we invite ORTA members and guests to join us for a walk on some of our favourite forest trails as we trek to the pond where the ceremony was held. We…",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://members.oakridgestrail.org/event-6920038",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {

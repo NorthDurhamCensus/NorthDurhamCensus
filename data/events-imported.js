@@ -3,98 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-11-30T19:23:16.128Z by tools/fetch-events.mjs
+// Generated 2026-12-02T02:47:30.773Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-township-2026-11-23-m7AgTEufH9",
-    "title": "Indoor Walking Trail",
-    "date": "2026-11-23",
-    "time": "6:00pm – 8:00pm",
-    "location": "Uxbridge Secondary School (127 Planks Lane)",
-    "description": "Looking for a fun way to stay active this fall and winter? Join fellow community members on the Indoor Walking Trail! Stay warm while getting your steps in, meeting new people, and enjoying some light exercise. Everyone is welcome, and all ages are invited to participate! $40 membership fee or $5 drop-in fee.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-24-dfq86P4KRb",
-    "title": "After School Adventures (Kindergarten to Grade 5)",
-    "date": "2026-11-24",
-    "time": "3:00pm – 4:00pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "A themed story and a hands-on STEAM activity for kids. Children 9 and under need a caregiver on site. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Learning",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-24-9dlL_fjiB3",
-    "title": "Creative Kids (Grades 1 to 5)",
-    "date": "2026-11-24",
-    "time": "6:15pm – 7:00pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Builds, missions and projects for kids. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-24-ZFV74euEjV",
-    "title": "Drop-in Genealogy Workshop",
-    "date": "2026-11-24",
-    "time": "2:30pm – 4:00pm",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Help with family history research and library genealogy resources. Drop-in. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Learning",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
   {
     "id": "imp-brock-library-guide-2026-11-25-AIhFcQlS01",
     "title": "Friendly Fiber Circle",
@@ -601,25 +515,6 @@ window.NDC.data.eventsImported =
     }
   },
   {
-    "id": "imp-theatre-on-the-ridge-2026-11-30-MEjfaPrBop",
-    "title": "Finding Your Voice",
-    "date": "2026-11-30",
-    "time": "10:00am – 12:00pm",
-    "location": "",
-    "description": "Join Carol Salamone around the piano and learn to sing while exploring the songs of the musical theatre songbook. This class is perfect for those wanting to take the first steps (notes!) to singing ensemble and solo show tunes, or for those who want to revisit their favourites or add new songs to their songlist. 10 am – 12 noon Monday October 19, October 26, November 2, November 9, November 16,…",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/finding-your-voice-7/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
-    }
-  },
-  {
     "id": "imp-uxbridge-township-2026-11-30-1uKB8D9hbF",
     "title": "Indoor Walking Trail",
     "date": "2026-11-30",
@@ -639,25 +534,6 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-onstage-uxbridge-2026-11-30-UoQYXR4xAZ",
-    "title": "OSU Board Meeting",
-    "date": "2026-11-30",
-    "time": "7:00pm – 9:00pm",
-    "location": "",
-    "description": "",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://onstageuxbridge.com/event/osu-board-meeting-4/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "onstage-uxbridge",
-      "name": "OnStage Uxbridge",
-      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -739,25 +615,6 @@ window.NDC.data.eventsImported =
       "id": "theatre-on-the-ridge",
       "name": "Theatre on the Ridge",
       "page": "https://theatreontheridge.ca/events/"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-12-01-2rWbsfZad2",
-    "title": "Giving Tuesday Flag Raising",
-    "date": "2026-12-01",
-    "time": "2:00pm – 2:30pm",
-    "location": "Town Hall (51 Toronto St. S.)",
-    "description": "Giving Tuesday is the world’s largest generosity movement, celebrating the power of giving and the impact of every act of kindness. Every act of generosity counts. Join the Township in marking this special occasion!",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
     }
   },
   {
@@ -3064,6 +2921,27 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-oak-ridges-trail-2027-01-06-zqTBRx5kTa",
+    "title": "Uxbridge - North/West Walker Woods (Conc. 6.) , Mod-Fast, Greg Jaski (Wed, January 06, 2027)",
+    "date": "2027-01-06",
+    "time": "9:30am",
+    "location": "",
+    "description": "Members only hike. Pre-registration is mandatory. No dogs. ORTA MAP 5; 14-17 km; 4-5 hr.; Mod - fast pace. Be prepared for winter conditions with icers and/or snowshoes, adequate clothing. Bring drink & lunch/snack. We will hike North Walker in this scenic forest of deciduous trees with its high canopy for approx. 7 km. The sandy trail is mainly flat with a few hills. Then walk 500m south on…",
+    "category": "Outdoors",
+    "tags": [
+      "Registration required"
+    ],
+    "url": "https://members.oakridgestrail.org/event-6936256",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "oak-ridges-trail",
+      "name": "Oak Ridges Trail Association",
+      "page": "https://www.oakridgestrail.org/hikes/"
+    }
+  },
+  {
     "id": "imp-town-hall-1873-2027-01-08-zYZebdWfhe",
     "title": "Mudmen in Concert",
     "date": "2027-01-08",
@@ -3938,6 +3816,25 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-04-01--ANmd0yl_q",
+    "title": "Rock of Ages",
+    "date": "2027-04-01",
+    "time": "7:30pm – 10:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "Opening Night!",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/rock-of-ages/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {

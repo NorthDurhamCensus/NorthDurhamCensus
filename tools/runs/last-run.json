@@ -1,6 +1,6 @@
 {
-  "at": "2026-11-30T19:23:16.128Z",
-  "kept": 196,
+  "at": "2026-12-02T02:47:30.773Z",
+  "kept": 191,
   "duplicates": 5,
   "statuses": {
     "working": 12,
@@ -14,8 +14,8 @@
       "name": "Township of Uxbridge",
       "status": "working",
       "ok": true,
-      "count": 382,
-      "kept": 46,
+      "count": 381,
+      "kept": 44,
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 45,
+      "kept": 42,
       "error": null
     },
     {
@@ -114,8 +114,8 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 9,
-      "kept": 3,
+      "count": 10,
+      "kept": 4,
       "error": null,
       "filtered": 6
     },
@@ -133,8 +133,8 @@
       "name": "Theatre on the Ridge",
       "status": "working",
       "ok": true,
-      "count": 9,
-      "kept": 9,
+      "count": 8,
+      "kept": 8,
       "error": null
     },
     {

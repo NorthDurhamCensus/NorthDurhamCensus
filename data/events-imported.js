@@ -3,74 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-02T02:47:30.773Z by tools/fetch-events.mjs
+// Generated 2026-12-03T07:35:49.947Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-brock-library-guide-2026-11-25-AIhFcQlS01",
-    "title": "Friendly Fiber Circle",
-    "date": "2026-11-25",
-    "time": "3:30pm – 4:30pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Knitting, crochet and fibre arts social group, all skill levels. Drop-in. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Arts & culture",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-11-25-f0Xkx8Y9Mw",
-    "title": "Indoor Walking Trail",
-    "date": "2026-11-25",
-    "time": "6:00pm – 8:00pm",
-    "location": "Uxbridge Secondary School (127 Planks Lane)",
-    "description": "Looking for a fun way to stay active this fall and winter? Join fellow community members on the Indoor Walking Trail! Stay warm while getting your steps in, meeting new people, and enjoying some light exercise. Everyone is welcome, and all ages are invited to participate! $40 membership fee or $5 drop-in fee.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-25-DBA9E08jE1",
-    "title": "Storytime Adventures",
-    "date": "2026-11-25",
-    "time": "10:00am – 11:00am",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Stories and activities for little ones, ages 0 and up. Bring your own snacks. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Learning",
-    "tags": [],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
   {
     "id": "imp-uxbridge-library-2026-11-26-3_elvhN4Ed",
     "title": "How To Be UnHackable",
@@ -596,63 +534,6 @@ window.NDC.data.eventsImported =
       "id": "brock-library-guide",
       "name": "Brock Township Public Library",
       "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-theatre-on-the-ridge-2026-12-01-1XlLIKaSS7",
-    "title": "First Read",
-    "date": "2026-12-01",
-    "time": "1:00pm – 3:30pm",
-    "location": "",
-    "description": "Gather around the production table to read plays from a variety of time periods, styles and origins. Scripts provided and participants are welcome to actively participate as a reader or sit back and listen to the story unfold. Discussions afterwards are always lively and interesting! 1 – 3:30 pm Tuesday October 6, November 3, December 1",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/first-read-6/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
-    }
-  },
-  {
-    "id": "imp-theatre-on-the-ridge-2026-12-01-DsSHsA0iot",
-    "title": "Potluck Lunch",
-    "date": "2026-12-01",
-    "time": "12:00pm – 1:00pm",
-    "location": "",
-    "description": "The perfect chance to socialize, share a meal and refuel between morning Scene Study and afternoon First Read Club. 12 noon – 1 pm Tuesday October 6, November 3, December 1",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/potluck-lunch-2/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
-    }
-  },
-  {
-    "id": "imp-theatre-on-the-ridge-2026-12-01-SznY-63W1N",
-    "title": "Scene Study",
-    "date": "2026-12-01",
-    "time": "10:30am – 12:00pm",
-    "location": "",
-    "description": "Scene Study with Michael & Annette Weekly acting classes introduce theatre concepts such as play structure, history, character development and presentation, all in an easy-going, light-hearted format. 10:30 – 12 noon Tuesday October 6, October 20, November 3, November 17, December 1 Register Here",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/scene-study-15/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {

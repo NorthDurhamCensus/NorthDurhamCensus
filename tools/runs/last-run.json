@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-02T02:47:30.773Z",
-  "kept": 191,
+  "at": "2026-12-03T07:35:49.947Z",
+  "kept": 185,
   "duplicates": 5,
   "statuses": {
     "working": 12,
@@ -15,7 +15,7 @@
       "status": "working",
       "ok": true,
       "count": 381,
-      "kept": 44,
+      "kept": 43,
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 42,
+      "kept": 40,
       "error": null
     },
     {
@@ -68,7 +68,7 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 45,
+      "count": 44,
       "kept": 17,
       "error": null,
       "filtered": 8
@@ -114,10 +114,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "kept": 4,
       "error": null,
-      "filtered": 6
+      "filtered": 5
     },
     {
       "id": "ontario-conservation-areas",
@@ -133,8 +133,8 @@
       "name": "Theatre on the Ridge",
       "status": "working",
       "ok": true,
-      "count": 8,
-      "kept": 8,
+      "count": 5,
+      "kept": 5,
       "error": null
     },
     {

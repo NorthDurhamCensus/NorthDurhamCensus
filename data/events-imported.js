@@ -3,56 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-03T07:35:49.947Z by tools/fetch-events.mjs
+// Generated 2026-12-04T14:56:50.619Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-library-2026-11-26-3_elvhN4Ed",
-    "title": "How To Be UnHackable",
-    "date": "2026-11-26",
-    "time": "",
-    "location": "",
-    "description": "Learn How To Be #UnHackable with KnowledgeFlow's Online Safety Workshop for older adults. Hosted at the Uxbridge Seniors Centre on November 26th from 1:30-3:00PM, this workshop is tailored to help you master how to secure your accounts, your personal information, and to protect your data. Our workshop will equip you with the skills and knowledge necessary to recognize scams with confidence…",
-    "category": "Learning",
-    "tags": [
-      "Seniors"
-    ],
-    "url": "https://uxlib.insigniails.com/Library/Event",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-library",
-      "name": "Uxbridge Public Library",
-      "page": "https://uxlib.insigniails.com/Library/Event"
-    },
-    "dateConfidence": "medium"
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-26-1LKZqrMhzL",
-    "title": "Reading Circle (SK to Grade 4)",
-    "date": "2026-11-26",
-    "time": "6:15pm – 7:00pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Children read with a trained Reading Buddy, then stories and literacy games. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
   {
     "id": "imp-uxbridge-township-2026-11-27-yqhYX93FqW",
     "title": "A Very Merry Movie Outing",
@@ -908,27 +864,6 @@ window.NDC.data.eventsImported =
       "id": "brock-library-guide",
       "name": "Brock Township Public Library",
       "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2026-12-04-ylnQS9NgLa",
-    "title": "Uxbridge - Countryside Preserve and Timber Tract - Moderate - Sheila King (Fri, December 04, 2026)",
-    "date": "2026-12-04",
-    "time": "9:30am",
-    "location": "",
-    "description": "Members, guests, and non-members welcome. Pre-registration is required. Non-members and new members are required to contact the hike leader by NOON the day before to discuss the hike in advance and ensure the hike is suitable for them. ORTA Map 5; 8km+; 2.5 hrs; between 4-4.5km/hr pace with minimal hills. Our hike will start at the Countryside Preserve Trailhead behind Walmart and continue into…",
-    "category": "Outdoors",
-    "tags": [
-      "Registration required"
-    ],
-    "url": "https://members.oakridgestrail.org/event-6931934",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {

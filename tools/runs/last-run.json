@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-03T07:35:49.947Z",
-  "kept": 185,
+  "at": "2026-12-04T14:56:50.619Z",
+  "kept": 182,
   "duplicates": 5,
   "statuses": {
     "working": 12,
@@ -42,7 +42,7 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 40,
+      "kept": 39,
       "error": null
     },
     {
@@ -60,7 +60,7 @@
       "status": "working",
       "ok": true,
       "count": 43,
-      "kept": 9,
+      "kept": 8,
       "error": null
     },
     {
@@ -115,9 +115,9 @@
       "status": "working",
       "ok": true,
       "count": 9,
-      "kept": 4,
+      "kept": 3,
       "error": null,
-      "filtered": 5
+      "filtered": 6
     },
     {
       "id": "ontario-conservation-areas",

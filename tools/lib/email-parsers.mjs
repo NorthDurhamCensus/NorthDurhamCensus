@@ -210,7 +210,10 @@ export function parseGovstackDigest(html) {
       dateConfidence: "high"
     });
   }
-  return dedupe(out);
+  // Two different events can share a name on the same day (Brock listed two
+  // "Craft & Bake Sale"s on Dec 5, 2026). Each has its own detail page, while
+  // repeat showings of one event share a page, so tell them apart by link.
+  return dedupe(out, event => event.url);
 }
 
 /* ---------------------------------------------------------------------------
@@ -418,11 +421,11 @@ export function parseDurhamHappening(html, { emailDate }) {
   return dedupe(out);
 }
 
-function dedupe(events) {
+function dedupe(events, extraKey = () => "") {
   const seen = new Map();
   for (const event of events) {
     const key = event.start.toISOString().slice(0, 10) + "|" +
-                event.title.toLowerCase().replace(/[^a-z0-9]+/g, "");
+                event.title.toLowerCase().replace(/[^a-z0-9]+/g, "") + "|" + extraKey(event);
     if (!seen.has(key)) seen.set(key, event);
   }
   return [...seen.values()];

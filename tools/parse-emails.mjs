@@ -249,7 +249,13 @@ function main() {
 
   const seen = new Map();
   for (const event of collected) {
-    const key = event.date + "|" + event.title.toLowerCase().replace(/[^a-z0-9]+/g, "");
+    let key = event.date + "|" + event.title.toLowerCase().replace(/[^a-z0-9]+/g, "");
+    // Same name, same day, same township calendar, but a different detail
+    // page: a different event (two "Craft & Bake Sale"s in Beaverton), not a
+    // second copy. Keep both.
+    const twin = seen.get(key);
+    if (twin && twin.source.id === event.source.id && /\/Detail\//i.test(event.url) &&
+        twin.url !== event.url) key += "|" + event.url;
     if (!seen.has(key)) seen.set(key, event);
   }
 

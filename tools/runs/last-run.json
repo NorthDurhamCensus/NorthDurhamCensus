@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-04T14:56:50.619Z",
-  "kept": 182,
+  "at": "2026-12-05T15:42:42.456Z",
+  "kept": 171,
   "duplicates": 5,
   "statuses": {
     "working": 12,
@@ -15,7 +15,7 @@
       "status": "working",
       "ok": true,
       "count": 381,
-      "kept": 43,
+      "kept": 42,
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 39,
+      "kept": 35,
       "error": null
     },
     {
@@ -69,9 +69,9 @@
       "status": "working",
       "ok": true,
       "count": 44,
-      "kept": 17,
+      "kept": 15,
       "error": null,
-      "filtered": 8
+      "filtered": 7
     },
     {
       "id": "scugog-library",
@@ -96,8 +96,8 @@
       "name": "The Uxbridge Cosmos",
       "status": "working",
       "ok": true,
-      "count": 35,
-      "kept": 9,
+      "count": 34,
+      "kept": 5,
       "error": null
     },
     {
@@ -114,10 +114,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "kept": 3,
       "error": null,
-      "filtered": 6
+      "filtered": 7
     },
     {
       "id": "ontario-conservation-areas",

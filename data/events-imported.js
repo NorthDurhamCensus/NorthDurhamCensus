@@ -3,155 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-04T14:56:50.619Z by tools/fetch-events.mjs
+// Generated 2026-12-05T15:42:42.456Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-township-2026-11-27-yqhYX93FqW",
-    "title": "A Very Merry Movie Outing",
-    "date": "2026-11-27",
-    "time": "6:00pm – 10:00pm",
-    "location": "The Uxbridge Music Hall",
-    "description": "A Very Merry Movie Outing Join the Ux55+ Active Living Centre for a festive holiday movie night featuring A Christmas Carol (1951) at the Uxbridge Music Hall! Ux55+ members are welcome to bring their family to enjoy this timeless Christmas classic, complete with free popcorn, hot chocolate and plenty of holiday cheer. Event Details When: Friday, November 27th Who: Ux55+ Active Living Centre…",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-uxbridge-cosmos-2026-11-27-OiecbhCXz9",
-    "title": "A Very Merry Moving Outing",
-    "date": "2026-11-27",
-    "time": "6:00pm – 9:30pm",
-    "location": "Uxbridge Music Hall, 16 Main Street South Uxbridge, Ontario, L9P 1H1",
-    "description": "",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/a-very-merry-moving-outing",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-27-K6_ZxdMzN3",
-    "title": "Junior Book Club (Grades 4 to 8)",
-    "date": "2026-11-27",
-    "time": "4:00pm – 5:00pm",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Monthly book club for kids: games, activities and discussion. Space is limited this month; register by email with the library. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-27-YyVMnz0rkT",
-    "title": "Reading Circle (SK to Grade 4)",
-    "date": "2026-11-27",
-    "time": "4:15pm – 5:00pm",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Children read with a trained Reading Buddy, then stories and literacy games. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-27-I-OWLPiNWu",
-    "title": "Storytime (ages 0 to 5)",
-    "date": "2026-11-27",
-    "time": "10:15am – 11:00am",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "A story and play time for children ages 0 to 5. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-uxbridge-cosmos-2026-11-28-LOupP907GG",
-    "title": "A Rotary Family Christmas - Breakfast with Santa",
-    "date": "2026-11-28",
-    "time": "10:00am – 2:00pm",
-    "location": "Uxbridge Historical Centre, 7239 Conc. 6, Uxbridge Ontario Uxbridge, ON, L9P 1E6",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/a-rotary-family-christmas-breakfast-with-santa",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-28-J2uWN4kk35",
-    "title": "Adult Book Club",
-    "date": "2026-11-28",
-    "time": "10:00am – 11:00am",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Monthly book club. Drop-in; pick up the book at the Sunderland Branch. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Arts & culture",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
   {
     "id": "imp-sideroads-of-scugog-2026-11-28-7U3PBtePHO",
     "title": "Beaverton Santa Claus Parade",
@@ -191,44 +48,6 @@ window.NDC.data.eventsImported =
     }
   },
   {
-    "id": "imp-uxbridge-cosmos-2026-11-28-ej9Aod9b8j",
-    "title": "Christmas Market & Bake Sale",
-    "date": "2026-11-28",
-    "time": "10:00am – 2:00pm",
-    "location": "Uxbridge Legion Branch 170, 109 Franklin Street Uxbridge, Ontario, L9P 1J5",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/christmas-market-bake-sale",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-uxbridge-cosmos-2026-11-28-HBITMSdATV",
-    "title": "Family Worship Centre Christmas Market",
-    "date": "2026-11-28",
-    "time": "9:00am – 3:00pm",
-    "location": "Family Worship Centre, 15 Medd Road Port Perry, Ontario, L9P 0L1",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/family-worship-centre-christmas-market",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
     "id": "imp-sideroads-of-scugog-2026-11-28-BKMmWuQCD0",
     "title": "Fleetwood Mac Mania at Great Blue Heron Casino",
     "date": "2026-11-28",
@@ -257,44 +76,6 @@ window.NDC.data.eventsImported =
     "category": "Community",
     "tags": [],
     "url": "https://www.sideroadsofscugog.ca/events/fleetwood-mac-mania-2",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-11-28-VRG-w5KPVa",
-    "title": "Holiday Market with Big Brothers and Big Sisters of North Durham",
-    "date": "2026-11-28",
-    "time": "9:00am – 4:00pm",
-    "location": "Scugog Community Centre, 1655 Reach Street Port Perry, Ontario, L9L 0C2",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/holiday-market",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-11-28-lYnfGm7BA-",
-    "title": "Intro to Scratchboard Workshop",
-    "date": "2026-11-28",
-    "time": "10:00am – 4:00pm",
-    "location": "META4 Contemporary Craft Gallery, 200 Queen Street Port Perry, ON, L9L 1B9",
-    "description": "",
-    "category": "Learning",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/meta4-scratchboard",
     "recurring": "",
     "contact": "",
     "imported": true,

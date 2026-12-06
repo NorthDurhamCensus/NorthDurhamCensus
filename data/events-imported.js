@@ -3,154 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-05T15:42:42.456Z by tools/fetch-events.mjs
+// Generated 2026-12-06T15:44:33.916Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-sideroads-of-scugog-2026-11-28-7U3PBtePHO",
-    "title": "Beaverton Santa Claus Parade",
-    "date": "2026-11-28",
-    "time": "6:00pm – 9:00pm",
-    "location": "Beaverton, ON",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/beaverton-santa-parade",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-11-28-SS6OsjJVHQ",
-    "title": "Cannington Santa Claus Parade",
-    "date": "2026-11-28",
-    "time": "11:00am – 1:00pm",
-    "location": "Cannington, ON",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/cannington-santa-parade",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-11-28-BKMmWuQCD0",
-    "title": "Fleetwood Mac Mania at Great Blue Heron Casino",
-    "date": "2026-11-28",
-    "time": "4:00pm – 5:00pm",
-    "location": "Great Blue Heron Casino & Hotel, 21777 Island Road Port Perry, Ontario, L9L 1B6",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/fleetwood-mac-mania-gbh",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-11-28-OmGpNW1EvO",
-    "title": "Fleetwood Mac Mania at Great Blue Heron Casino",
-    "date": "2026-11-28",
-    "time": "7:00pm – 8:00pm",
-    "location": "Great Blue Heron Casino & Hotel, 21777 Island Road Port Perry, Ontario, L9L 1B6",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/fleetwood-mac-mania-2",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-28-yrgQBpoJ2a",
-    "title": "Make and Take: 3D Paper Star Garland",
-    "date": "2026-11-28",
-    "time": "11:00am – 1:30pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Make and Take Saturday: a holiday craft to make and take home. Drop-in, while supplies last; children need an adult with them. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-28-0xURYzcY84",
-    "title": "Make and Take: Acorn Gnome Ornaments",
-    "date": "2026-11-28",
-    "time": "11:00am – 1:30pm",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Make and Take Saturday: a holiday craft to make and take home. Drop-in, while supplies last; children need an adult with them. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-11-28-B_3y7_UTas",
-    "title": "Make and Take: Festive Felt Air Freshener",
-    "date": "2026-11-28",
-    "time": "11:00am – 1:30pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Make and Take Saturday: a holiday craft to make and take home. Drop-in, while supplies last; children need an adult with them. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
   {
     "id": "imp-sideroads-of-scugog-2026-11-29-hXMZ5jXYPS",
     "title": "A Merry Market at Applewood Farm & Winery",
@@ -583,25 +441,6 @@ window.NDC.data.eventsImported =
       "id": "scugog-library",
       "name": "Scugog Memorial Public Library",
       "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-theatre-on-the-ridge-2026-12-04-WgcPfjnvhL",
-    "title": "Moving Well",
-    "date": "2026-12-04",
-    "time": "9:30am – 11:00am",
-    "location": "",
-    "description": "This is the class to rebalance and re-energize from too much time behind your laptop or the demands of specialized or repetitive activities. Discover the benefits of “moving well” and realizing your full movement potential, including the value of incorporating stretch, strength and breathing into your body maintenance philosophy. This non-aerobic class works with gravity, body weight, breath and…",
-    "category": "Sports & rec",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/moving-well-17/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {

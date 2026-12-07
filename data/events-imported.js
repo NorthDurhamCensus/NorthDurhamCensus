@@ -3,50 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-06T15:44:33.916Z by tools/fetch-events.mjs
+// Generated 2026-12-07T19:46:18.015Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-sideroads-of-scugog-2026-11-29-hXMZ5jXYPS",
-    "title": "A Merry Market at Applewood Farm & Winery",
-    "date": "2026-11-29",
-    "time": "11:00am – 4:00pm",
-    "location": "Applewood Farm & Winery, 2055 Saintfield Road Scugog, Ontario, L0C 1H0",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/sun-a-merry-market-at-applewood-farm-winery",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-11-30-4ljEULfkh7",
-    "title": "Bakersville: Gingerbread Drop-off",
-    "date": "2026-11-30",
-    "time": "10:00am – 6:00pm",
-    "location": "Kent Farndale Gallery, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Bring your gingerbread creation for the Bakersville village. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
   {
     "id": "imp-uxbridge-township-2026-11-30-1uKB8D9hbF",
     "title": "Indoor Walking Trail",
@@ -1272,6 +1234,25 @@ window.NDC.data.eventsImported =
       "id": "brock-library-guide",
       "name": "Brock Township Public Library",
       "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
+    }
+  },
+  {
+    "id": "imp-oak-ridges-trail-2026-12-11-sfo94YVj3d",
+    "title": "Uxbridge - East Walker Woods (Conc. 7) Mod-fast, Anna Sunn (Fri, December 11, 2026)",
+    "date": "2026-12-11",
+    "time": "9:30am",
+    "location": "",
+    "description": "Members and non-members welcome. Non-members and new members are asked to contact the hike leader no later than 6 pm the evening before to discuss whether this hike is suitable for you. ORTA Map 5; 10 kms; 2.5 hrs; Some hills. Meet at 9:15 am for a 9:30 start. Walker Woods has a beautiful mix of deciduous and coniferous trees with a moderately rolling terrain across both single and double track…",
+    "category": "Outdoors",
+    "tags": [],
+    "url": "https://members.oakridgestrail.org/event-6947957",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "oak-ridges-trail",
+      "name": "Oak Ridges Trail Association",
+      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {

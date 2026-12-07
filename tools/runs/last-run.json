@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-06T15:44:33.916Z",
-  "kept": 163,
+  "at": "2026-12-07T19:46:18.015Z",
+  "kept": 162,
   "duplicates": 5,
   "statuses": {
     "working": 12,
@@ -68,8 +68,8 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 41,
-      "kept": 11,
+      "count": 40,
+      "kept": 10,
       "error": null,
       "filtered": 6
     },
@@ -79,7 +79,7 @@
       "status": "working",
       "ok": true,
       "count": 28,
-      "kept": 28,
+      "kept": 27,
       "error": null
     },
     {
@@ -115,9 +115,9 @@
       "status": "working",
       "ok": true,
       "count": 9,
-      "kept": 3,
+      "kept": 4,
       "error": null,
-      "filtered": 6
+      "filtered": 5
     },
     {
       "id": "ontario-conservation-areas",

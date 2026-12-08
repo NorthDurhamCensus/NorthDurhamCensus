@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-07T19:46:18.015Z",
-  "kept": 162,
+  "at": "2026-12-08T18:38:33.113Z",
+  "kept": 160,
   "duplicates": 5,
   "statuses": {
     "working": 12,
@@ -14,7 +14,7 @@
       "name": "Township of Uxbridge",
       "status": "working",
       "ok": true,
-      "count": 381,
+      "count": 383,
       "kept": 42,
       "error": null
     },
@@ -68,7 +68,7 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 40,
+      "count": 38,
       "kept": 10,
       "error": null,
       "filtered": 6
@@ -79,7 +79,7 @@
       "status": "working",
       "ok": true,
       "count": 28,
-      "kept": 27,
+      "kept": 25,
       "error": null
     },
     {
@@ -114,10 +114,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 9,
+      "count": 7,
       "kept": 4,
       "error": null,
-      "filtered": 5
+      "filtered": 3
     },
     {
       "id": "ontario-conservation-areas",

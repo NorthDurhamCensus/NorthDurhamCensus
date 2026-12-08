@@ -438,3 +438,59 @@ export const EMAIL_PARSERS = {
   "durham-happening": parseDurhamHappening,
   "generic": parseGenericNewsletter
 };
+
+/* ---------------------------------------------------------------------------
+   Finding the place in the prose
+   ---------------------------------------------------------------------------
+   Most newsletter listings have no "where" field: the place is in the
+   sentence ("held at the Meeting Place & Log Cabin, 284 Simcoe St Beaverton",
+   "at Woodville United Church", "Beaverton Legion Br 135 is hosting").
+   findVenue() picks it out so the event shows its place and the map can put
+   it on a known spot. Only facts (a name or an address) are taken, never the
+   newsletter's wording. It returns "" when nothing is plain enough.
+   --------------------------------------------------------------------------- */
+
+// A capitalised word. A full stop only joins on in "St. Paul's" style short
+// forms, so "Woodville United Church. Brought to you by" stops at Church.
+const CAP = "(?:(?:St|Mt|Dr)\\.|[A-Z0-9][\\w'’-]*)";
+const NAME = `${CAP}(?:\\s+(?:&|and|of|the|de)?\\s*${CAP})*`;
+const STREET = "(?:St|Street|Rd|Road|Ave|Avenue|Dr|Drive|Blvd|Line|Sideroad|Hwy|Highway|Cres|Crescent|Lane|Way|Court|Ct)";
+const ADDRESS = new RegExp(`\\b(\\d{1,5}\\s+${CAP}(?:\\s+${CAP})*?\\s+${STREET}\\b\\.?)(?:,?\\s+(${CAP}(?:\\s+${CAP})?))?`);
+const AT_PLACE = new RegExp(`\\b(?:held at|hosted at|takes place at|taking place at|gather at|starting at|meet at|at)\\s+(?:the\\s+)?(${NAME})`);
+const VENUE_WORDS = "(?:United Church|Anglican Church|Presbyterian Church|Baptist Church|Church|Legion(?:\\s+Br(?:anch)?\\.?\\s*\\d+)?|Community Centre|Community Center|Recreation Centre|Arena|Town Hall|Hall|Public Library|Library|Fairgrounds|Park|High School|Public School|School|Museum|Brewery|Brewing(?:\\s+Co\\.?)?|Farm|Theatre|Market)";
+const VENUE_NAME = new RegExp(`\\b(${CAP}(?:\\s+(?:&|and|of)?\\s*${CAP})*?\\s+${VENUE_WORDS})\\b`);
+const TOWNS = ["Port Perry", "Uxbridge", "Beaverton", "Cannington", "Sunderland",
+  "Blackstock", "Greenbank", "Goodwood", "Leaskdale", "Udora", "Zephyr", "Sandford",
+  "Nestleton", "Caesarea", "Seagrave", "Prince Albert", "Utica", "Manilla", "Woodville"];
+const NOT_A_PLACE = /^(?:\d|noon|night|dusk|dawn|the door|intermission|our|your|this|that|least|all|home|times?)\b/i;
+
+const townIn = text => TOWNS.find(t => new RegExp(`\\b${t}\\b`).test(text)) || "";
+const withTown = (place, text) => {
+  if (townIn(place)) return place;                     // "Woodville United Church"
+  const town = townIn(text);
+  return town ? `${place}, ${town}` : place;
+};
+
+export function findVenue(title = "", description = "") {
+  const text = String(description).replace(/\s+/g, " ").trim();
+  const both = `${title} ${text}`;
+
+  const at = AT_PLACE.exec(text);
+  // "at TNDF's annual market" names a host, not a place.
+  const atPlace = at && !NOT_A_PLACE.test(at[1]) && at[1].length >= 4 && !/['’]s$/.test(at[1])
+    ? at[1].replace(/[.,]$/, "") : "";
+
+  const address = ADDRESS.exec(text);
+  if (address) {
+    const street = address[1].replace(/\.$/, "");
+    const town = address[2] && TOWNS.includes(address[2]) ? address[2] : townIn(both);
+    const name = atPlace && !atPlace.startsWith(street) ? `${atPlace}, ` : "";
+    return `${name}${street}${town ? `, ${town}` : ""}`;
+  }
+  if (atPlace && VENUE_NAME.test(atPlace)) return withTown(atPlace, both);
+
+  const named = VENUE_NAME.exec(title) || VENUE_NAME.exec(text);
+  if (named && !NOT_A_PLACE.test(named[1])) return withTown(named[1], both);
+  if (atPlace) return withTown(atPlace, both);
+  return townIn(title) || townIn(text);
+}

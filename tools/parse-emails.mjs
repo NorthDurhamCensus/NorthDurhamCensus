@@ -31,7 +31,7 @@ import { createHash } from "node:crypto";
 // "11:00pm" and pushed evening events onto the next day. Pin the clock to
 // Eastern before any date is touched.
 process.env.TZ = "America/Toronto";
-import { EMAIL_PARSERS, isNorthDurham, plainlyElsewhere } from "./lib/email-parsers.mjs";
+import { EMAIL_PARSERS, isNorthDurham, plainlyElsewhere, findVenue } from "./lib/email-parsers.mjs";
 import { guessCategory } from "./lib/categories.mjs";
 import { guessTags } from "./lib/tags.mjs";
 
@@ -224,7 +224,7 @@ function main() {
         title: event.title,
         date: isoDate(event.start),
         time: formatTime(event.start, event.end, event.allDay),
-        location: event.location || "",
+        location: event.location || findVenue(event.title, event.description || event.tagText || ""),
         description: trimText(event.description, 400),
         category: guessCategory(event),
         tags: guessTags({ title: event.title, description: `${event.description || ""} ${event.tagText || ""}` }),

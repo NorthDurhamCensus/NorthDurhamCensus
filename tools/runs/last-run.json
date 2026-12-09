@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-08T18:38:33.113Z",
-  "kept": 160,
+  "at": "2026-12-09T21:11:39.750Z",
+  "kept": 155,
   "duplicates": 5,
   "statuses": {
     "working": 12,
@@ -14,8 +14,8 @@
       "name": "Township of Uxbridge",
       "status": "working",
       "ok": true,
-      "count": 383,
-      "kept": 42,
+      "count": 385,
+      "kept": 44,
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 32,
+      "kept": 28,
       "error": null
     },
     {
@@ -79,7 +79,7 @@
       "status": "working",
       "ok": true,
       "count": 28,
-      "kept": 25,
+      "kept": 20,
       "error": null
     },
     {
@@ -96,8 +96,8 @@
       "name": "The Uxbridge Cosmos",
       "status": "working",
       "ok": true,
-      "count": 32,
-      "kept": 5,
+      "count": 35,
+      "kept": 8,
       "error": null
     },
     {
@@ -114,10 +114,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 7,
+      "count": 9,
       "kept": 4,
       "error": null,
-      "filtered": 3
+      "filtered": 5
     },
     {
       "id": "ontario-conservation-areas",
@@ -133,8 +133,8 @@
       "name": "Theatre on the Ridge",
       "status": "working",
       "ok": true,
-      "count": 4,
-      "kept": 4,
+      "count": 3,
+      "kept": 3,
       "error": null
     },
     {

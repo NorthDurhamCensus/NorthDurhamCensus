@@ -3,160 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-08T18:38:33.113Z by tools/fetch-events.mjs
+// Generated 2026-12-09T21:11:39.750Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-brock-library-guide-2026-12-01-CBLMRAnidh",
-    "title": "After School Adventures (Kindergarten to Grade 5)",
-    "date": "2026-12-01",
-    "time": "3:00pm – 4:00pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "A themed story and a hands-on STEAM activity for kids. Children 9 and under need a caregiver on site. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Learning",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-01-7k7kpjjJsw",
-    "title": "Creative Kids (Grades 1 to 5)",
-    "date": "2026-12-01",
-    "time": "6:15pm – 7:00pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Builds, missions and projects for kids. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-02-sLCPZfG7ZZ",
-    "title": "Babytime",
-    "date": "2026-12-02",
-    "time": "11:00am – 11:30am",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Songs, bounces and stories for babies (newborn to 16 months) with a parent or caregiver. Drop-in, no registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-02-b77kpk4QR8",
-    "title": "Bakersville: Gingerbread Drop-off",
-    "date": "2026-12-02",
-    "time": "10:00am – 6:00pm",
-    "location": "Kent Farndale Gallery, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Bring your gingerbread creation for the Bakersville village. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-02-30ykgkGtZT",
-    "title": "Free 55+ Chair Yoga",
-    "date": "2026-12-02",
-    "time": "2:15pm – 3:15pm",
-    "location": "Rotary Room, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Free to attend: chair yoga for ages 55 and up, with Community Care. First-timers register with the instructor at the first class. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Sports & rec",
-    "tags": [
-      "Free",
-      "Seniors"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-02-O3KLNHQBnR",
-    "title": "Free 55+ Exercise Class (Falls Prevention)",
-    "date": "2026-12-02",
-    "time": "1:00pm – 2:00pm",
-    "location": "Rotary Room, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Free to attend: exercise class for ages 55 and up, with Community Care. First-timers register with the instructor at the first class. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Seniors"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-02-oiZkONhkj3",
-    "title": "Friendly Fiber Circle",
-    "date": "2026-12-02",
-    "time": "3:30pm – 4:30pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Knitting, crochet and fibre arts social group, all skill levels. Drop-in. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Arts & culture",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
   {
     "id": "imp-uxbridge-township-2026-12-02-EO-fer7ddQ",
     "title": "Indoor Walking Trail",
@@ -177,47 +29,6 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-02--hYluRoJLv",
-    "title": "Storytime Adventures",
-    "date": "2026-12-02",
-    "time": "10:00am – 11:00am",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Stories and activities for little ones, ages 0 and up. Bring your own snacks. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Learning",
-    "tags": [],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-02-qkywHlbqEB",
-    "title": "Toddler Time",
-    "date": "2026-12-02",
-    "time": "10:00am – 10:45am",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "For toddlers 16 months to 3 years with a parent or caregiver. Drop-in, no registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
     }
   },
   {
@@ -669,25 +480,6 @@ window.NDC.data.eventsImported =
       "id": "beaverton-town-hall-players",
       "name": "Beaverton Town Hall Players",
       "page": "https://www.bthp.ca/blog"
-    }
-  },
-  {
-    "id": "imp-theatre-on-the-ridge-2026-12-07-yWkisCV2Yz",
-    "title": "Finding Your Voice",
-    "date": "2026-12-07",
-    "time": "10:00am – 12:00pm",
-    "location": "",
-    "description": "Join Carol Salamone around the piano and learn to sing while exploring the songs of the musical theatre songbook. This class is perfect for those wanting to take the first steps (notes!) to singing ensemble and solo show tunes, or for those who want to revisit their favourites or add new songs to their songlist. 10 am – 12 noon Monday October 19, October 26, November 2, November 9, November 16,…",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/finding-your-voice-8/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {
@@ -1439,6 +1231,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-uxbridge-township-2026-12-13-cf90kYz0Xq",
+    "title": "Gingerbread Cookie Decorating",
+    "date": "2026-12-13",
+    "time": "",
+    "location": "Zehrs Uxbridge",
+    "description": "Donation of a non perishable food item 11-12pm 1-2pm",
+    "category": "Community",
+    "tags": [],
+    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "uxbridge-township",
+      "name": "Township of Uxbridge",
+      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-uxbridge-cosmos-2026-12-13-Cm7BLP4_e-",
+    "title": "Historic Leaskdale Church Annual Christmas Service",
+    "date": "2026-12-13",
+    "time": "2:00pm – 4:30pm",
+    "location": "Historic Leaskdale Church, 11850 Regional Road 1 Leaskdale",
+    "description": "",
+    "category": "Community",
+    "tags": [],
+    "url": "https://www.thecosmos.ca/events/historic-leaskdale-church-annual-christmas-service",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "uxbridge-cosmos",
+      "name": "The Uxbridge Cosmos",
+      "page": "https://www.thecosmos.ca/events"
+    }
+  },
+  {
     "id": "imp-sideroads-of-scugog-2026-12-13-RypBB1p9nZ",
     "title": "Vintage Holiday Weekend in Downtown Port Perry",
     "date": "2026-12-13",
@@ -1455,6 +1285,25 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-uxbridge-cosmos-2026-12-14-o9jE9kcD_b",
+    "title": "Handel’s ‘Messiah’",
+    "date": "2026-12-14",
+    "time": "7:00pm – 11:00pm",
+    "location": "Uxbridge Baptist Church, 231 Brock Street West Uxbridge, Ontario, L9P 1B1",
+    "description": "",
+    "category": "Community",
+    "tags": [],
+    "url": "https://www.thecosmos.ca/events/uxbridge-messiah",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "uxbridge-cosmos",
+      "name": "The Uxbridge Cosmos",
+      "page": "https://www.thecosmos.ca/events"
     }
   },
   {
@@ -1521,6 +1370,25 @@ window.NDC.data.eventsImported =
       "id": "brock-library-guide",
       "name": "Brock Township Public Library",
       "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
+    }
+  },
+  {
+    "id": "imp-uxbridge-cosmos-2026-12-15-cXgMl4EDJV",
+    "title": "Handel’s ‘Messiah’",
+    "date": "2026-12-15",
+    "time": "7:00pm – 11:00pm",
+    "location": "Uxbridge Baptist Church, 231 Brock Street West Uxbridge, Ontario, L9P 1B1",
+    "description": "",
+    "category": "Community",
+    "tags": [],
+    "url": "https://www.thecosmos.ca/events/uxbridge-messiah-d3e6h",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "uxbridge-cosmos",
+      "name": "The Uxbridge Cosmos",
+      "page": "https://www.thecosmos.ca/events"
     }
   },
   {
@@ -1927,6 +1795,27 @@ window.NDC.data.eventsImported =
       "id": "brock-library-guide",
       "name": "Brock Township Public Library",
       "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
+    }
+  },
+  {
+    "id": "imp-uxbridge-township-2026-12-19-Nfgc6BgsuO",
+    "title": "Santa Swim at Uxpool",
+    "date": "2026-12-19",
+    "time": "10:30am – 12:00pm",
+    "location": "1 Parkside Drive, Uxbridge",
+    "description": "There's a festive family swim coming up at Uxpool this season! Make a splash with some holiday fun on Saturday, December 19 from 10:30 a.m. to 12:00 p.m. Enjoy holiday music, a visit from Mr. and Mrs. Claus, a candy cane treat and a craft to take home! Regular admission rates and pool rules apply.",
+    "category": "Sports & rec",
+    "tags": [
+      "Family-friendly"
+    ],
+    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "uxbridge-township",
+      "name": "Township of Uxbridge",
+      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
     }
   },
   {

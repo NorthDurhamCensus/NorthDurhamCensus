@@ -3,53 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-09T21:11:39.750Z by tools/fetch-events.mjs
+// Generated 2026-12-10T22:55:22.989Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-township-2026-12-02-EO-fer7ddQ",
-    "title": "Indoor Walking Trail",
-    "date": "2026-12-02",
-    "time": "6:00pm – 8:00pm",
-    "location": "Uxbridge Secondary School (127 Planks Lane)",
-    "description": "Looking for a fun way to stay active this fall and winter? Join fellow community members on the Indoor Walking Trail! Stay warm while getting your steps in, meeting new people, and enjoying some light exercise. Everyone is welcome, and all ages are invited to participate! $40 membership fee or $5 drop-in fee.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-03-PncmYcejHM",
-    "title": "Bakersville: Gingerbread Drop-off",
-    "date": "2026-12-03",
-    "time": "10:00am – 9:00pm",
-    "location": "Kent Farndale Gallery, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Bring your gingerbread creation for the Bakersville village. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
   {
     "id": "imp-brock-library-guide-2026-12-03-xfEDvmVTQe",
     "title": "Reading Circle (SK to Grade 4)",
@@ -756,27 +715,6 @@ window.NDC.data.eventsImported =
       "id": "scugog-library",
       "name": "Scugog Memorial Public Library",
       "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2026-12-09-mDMLIx2eKL",
-    "title": "Uxbridge - Glen Major (Conc. 6 - aggregate pit) fast, Teri Tworzyanski (Wed, December 09, 2026)",
-    "date": "2026-12-09",
-    "time": "9:30am",
-    "location": "",
-    "description": "Members only hike. Pre-registration mandatory. ORTA Map 5; 15+ km; Fast; 4+hrs; Hike through Glen Major & Walker Woods. We will start a little easier and hike up through Walker for a short loop before heading south. Check the weather forecast and be appropriately equipped. Bring water, lunch and snacks. Come out to explore this area of rolling hills. Formerly the site of a large gravel pit, the…",
-    "category": "Food & farms",
-    "tags": [
-      "Registration required"
-    ],
-    "url": "https://members.oakridgestrail.org/event-6925212",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {
@@ -2136,6 +2074,27 @@ window.NDC.data.eventsImported =
       "id": "town-hall-1873",
       "name": "Town Hall 1873",
       "page": "https://app.arts-people.com/index.php?ticketing=townh"
+    }
+  },
+  {
+    "id": "imp-oak-ridges-trail-2027-01-01-IJKejDY9sg",
+    "title": "Uxbridge - Wilder & Walker, Mod-Fast, Sheila King (Fri, January 01, 2027)",
+    "date": "2027-01-01",
+    "time": "9:30am",
+    "location": "",
+    "description": "Members, guests and non-members welcome. Pre-registration is mandatory. Non-members and new members are asked to contact the hike leader by noon the day prior to determine if the hike is suitable for them. ORTA Map 5; ~10km; 2.5+ hrs; ~4.5k/hr. Pace, distance and duration may be adjusted depending on conditions. Join us for our first hike of the New Year in the beautiful Wilder Forest and Walker…",
+    "category": "Sports & rec",
+    "tags": [
+      "Registration required"
+    ],
+    "url": "https://members.oakridgestrail.org/event-6953845",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "oak-ridges-trail",
+      "name": "Oak Ridges Trail Association",
+      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {

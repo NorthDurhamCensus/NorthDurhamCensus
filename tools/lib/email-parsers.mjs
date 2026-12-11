@@ -462,7 +462,8 @@ const VENUE_NAME = new RegExp(`\\b(${CAP}(?:\\s+(?:&|and|of)?\\s*${CAP})*?\\s+${
 const TOWNS = ["Port Perry", "Uxbridge", "Beaverton", "Cannington", "Sunderland",
   "Blackstock", "Greenbank", "Goodwood", "Leaskdale", "Udora", "Zephyr", "Sandford",
   "Nestleton", "Caesarea", "Seagrave", "Prince Albert", "Utica", "Manilla", "Woodville"];
-const NOT_A_PLACE = /^(?:\d|noon|night|dusk|dawn|the door|intermission|our|your|this|that|least|all|home|times?)\b/i;
+// "\d+" so a phone number ("RSVP to Anne at 705-357-3637") is not a place.
+const NOT_A_PLACE = /^(?:\d+|noon|night|dusk|dawn|the door|intermission|our|your|this|that|least|all|home|times?)\b/i;
 
 const townIn = text => TOWNS.find(t => new RegExp(`\\b${t}\\b`).test(text)) || "";
 const withTown = (place, text) => {

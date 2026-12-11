@@ -3,177 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-10T22:55:22.989Z by tools/fetch-events.mjs
+// Generated 2026-12-11T23:38:58.033Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-brock-library-guide-2026-12-03-xfEDvmVTQe",
-    "title": "Reading Circle (SK to Grade 4)",
-    "date": "2026-12-03",
-    "time": "6:15pm – 7:00pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Children read with a trained Reading Buddy, then stories and literacy games. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-town-hall-1873-2026-12-03-QBrLnUytC-",
-    "title": "Take Me Home: Christmas with John Denver and Glen Campbell",
-    "date": "2026-12-03",
-    "time": "7:00pm",
-    "location": "Town Hall 1873 Theatre, Port Perry",
-    "description": "Presented by Rowen Productions at Town Hall 1873 Theatre. Listing from Town Hall 1873; tickets and full details from their box office (905-985-8181).",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://app.arts-people.com/?show=351382",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "town-hall-1873",
-      "name": "Town Hall 1873",
-      "page": "https://app.arts-people.com/index.php?ticketing=townh"
-    }
-  },
-  {
-    "id": "imp-beaverton-town-hall-players-2026-12-04-RzYG4uk-8x",
-    "title": "Characters of Christmas (Beaverton Town Hall Players)",
-    "date": "2026-12-04",
-    "time": "",
-    "location": "Beaverton Town Hall, Beaverton",
-    "description": "Holiday show with songs and puppets by the Beaverton Town Hall Players. Check show times with the Players. Tickets online through Zeffy, in person at Jack's Place For Kids, or cash at the door. Listing from bthp.ca.",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://www.bthp.ca/blog",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "beaverton-town-hall-players",
-      "name": "Beaverton Town Hall Players",
-      "page": "https://www.bthp.ca/blog"
-    }
-  },
-  {
-    "id": "imp-uxbridge-cosmos-2026-12-04-CDkz76N4fM",
-    "title": "Downtown Holiday Trail",
-    "date": "2026-12-04",
-    "time": "5:00pm – 8:00pm",
-    "location": "",
-    "description": "",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/downtown-holiday-trail",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-04-GeJpvXoMAG",
-    "title": "Free 55+ Exercise Class (Falls Prevention)",
-    "date": "2026-12-04",
-    "time": "1:00pm – 2:00pm",
-    "location": "Rotary Room, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Free to attend: exercise class for ages 55 and up, with Community Care. First-timers register with the instructor at the first class. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Seniors"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-04-gJwK28ql8x",
-    "title": "Reading Circle (SK to Grade 4)",
-    "date": "2026-12-04",
-    "time": "4:15pm – 5:00pm",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Children read with a trained Reading Buddy, then stories and literacy games. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-04-J8mxPj1VIZ",
-    "title": "Storytime (ages 0 to 5)",
-    "date": "2026-12-04",
-    "time": "10:15am – 11:00am",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "A story and play time for children ages 0 to 5. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-12-04-_q97ZUZ6Rs",
-    "title": "Uxbridge's Holiday Trail and Cindy Wood Christmas Crawl",
-    "date": "2026-12-04",
-    "time": "5:00pm – 8:00pm",
-    "location": "",
-    "description": "The Ultimate Winter Holiday Shopping Experience Throughout December, get your holiday shopping done in the small town of Uxbridge during our annual Christmas market event, at one of a kind boutiques, and dine at local restaurants in Uxbridge! Meet Santa Claus and discover the Holiday Charm of Uxbridge, enjoy the sounds of the season, and stellar Christmas lights featured in the shop windows, and…",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
   {
     "id": "imp-sideroads-of-scugog-2026-12-05-Vb0MBQiF6E",
     "title": "Adventures with Santa at Willowtree Farm",
@@ -571,25 +406,6 @@ window.NDC.data.eventsImported =
     }
   },
   {
-    "id": "imp-theatre-on-the-ridge-2026-12-09-sFCxUh76kR",
-    "title": "Christmas on the Ridge",
-    "date": "2026-12-09",
-    "time": "7:00pm – 9:00pm",
-    "location": "",
-    "description": "Our annual holiday party, Christmas on the Ridge, is just around the corner. We’re excited to welcome everyone this holiday season to our new home and invite you to join us for songs, scenes, stories, special guests, lots of holiday cheer and a visit from Saint Nick himself! Christmas on the Ridge is also our time to celebrate the many accomplishments of 2026 and to recognize the many volunteers…",
-    "category": "Community",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/christmas-on-the-ridge-2/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
-    }
-  },
-  {
     "id": "imp-scugog-library-2026-12-09-W1Oanst1CM",
     "title": "Free 55+ Chair Yoga",
     "date": "2026-12-09",
@@ -901,25 +717,6 @@ window.NDC.data.eventsImported =
       "id": "brock-library-guide",
       "name": "Brock Township Public Library",
       "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2026-12-11-sfo94YVj3d",
-    "title": "Uxbridge - East Walker Woods (Conc. 7) Mod-fast, Anna Sunn (Fri, December 11, 2026)",
-    "date": "2026-12-11",
-    "time": "9:30am",
-    "location": "",
-    "description": "Members and non-members welcome. Non-members and new members are asked to contact the hike leader no later than 6 pm the evening before to discuss whether this hike is suitable for you. ORTA Map 5; 10 kms; 2.5 hrs; Some hills. Meet at 9:15 am for a 9:30 start. Walker Woods has a beautiful mix of deciduous and coniferous trees with a moderately rolling terrain across both single and double track…",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://members.oakridgestrail.org/event-6947957",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {

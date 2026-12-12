@@ -3,220 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-11T23:38:58.033Z by tools/fetch-events.mjs
+// Generated 2026-12-12T22:19:27.100Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-05-Vb0MBQiF6E",
-    "title": "Adventures with Santa at Willowtree Farm",
-    "date": "2026-12-05",
-    "time": "10:00am – 4:00pm",
-    "location": "Willowtree Farm, 975 Durham Regional Road 21 Port Perry, ON, L9L 1B5",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/willowtree-santa-adventure-1",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-05-5jR3Sbuh76",
-    "title": "All Ages Family Fun Saturday",
-    "date": "2026-12-05",
-    "time": "10:30am – 12:00pm",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Crafts, stories and songs for children with their parents or caregivers. Free, drop-in, no registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly",
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-05-VGrCVMmuQl",
-    "title": "Annual Snowflake Sale",
-    "date": "2026-12-05",
-    "time": "runs to Dec 28",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Handcrafted gifts by local artists and artisans, during library hours; part of every sale supports the library. Closed Dec 24 to 26. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-05-UOmnDEfu4u",
-    "title": "Bakersville Gingerbread Village",
-    "date": "2026-12-05",
-    "time": "runs to Jan 3",
-    "location": "Kent Farndale Gallery, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "The gallery becomes a gingerbread winter wonderland, open during library hours (opens Dec 5 at 10am). All ages. Library closed Dec 24 to 26 and Jan 1. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Arts & culture",
-    "tags": [
-      "Family-friendly"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-beaverton-town-hall-players-2026-12-05-mqKZvzzTth",
-    "title": "Characters of Christmas (Beaverton Town Hall Players)",
-    "date": "2026-12-05",
-    "time": "",
-    "location": "Beaverton Town Hall, Beaverton",
-    "description": "Holiday show with songs and puppets by the Beaverton Town Hall Players. Check show times with the Players. Tickets online through Zeffy, in person at Jack's Place For Kids, or cash at the door. Listing from bthp.ca.",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://www.bthp.ca/blog",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "beaverton-town-hall-players",
-      "name": "Beaverton Town Hall Players",
-      "page": "https://www.bthp.ca/blog"
-    }
-  },
-  {
-    "id": "imp-uxbridge-cosmos-2026-12-05-_Zxe0XfBDq",
-    "title": "Downtown Holiday Trail",
-    "date": "2026-12-05",
-    "time": "5:00pm – 8:00pm",
-    "location": "",
-    "description": "",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/downtown-holiday-trail-rb4br",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-05-NBf6W1nXI1",
-    "title": "Make and Take: Acorn Gnome Ornaments",
-    "date": "2026-12-05",
-    "time": "11:00am – 1:30pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Make and Take Saturday: a holiday craft to make and take home. Drop-in, while supplies last; children need an adult with them. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-05-mME99blD-4",
-    "title": "Make and Take: Book Page Wreath",
-    "date": "2026-12-05",
-    "time": "11:00am – 1:30pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Make and Take Saturday: a holiday craft to make and take home. Drop-in, while supplies last; children need an adult with them. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-05-fanP7iqShQ",
-    "title": "Make and Take: Festive Felt Air Freshener",
-    "date": "2026-12-05",
-    "time": "11:00am – 1:30pm",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Make and Take Saturday: a holiday craft to make and take home. Drop-in, while supplies last; children need an adult with them. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-05-dBkt9FbXGU",
-    "title": "Scugog Santa Claus Parade",
-    "date": "2026-12-05",
-    "time": "5:00pm – 6:00pm",
-    "location": "Port Perry Fairgrounds, 15835 Old Simcoe Road Port Perry, Ontario, L9L 0A2",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/scugog-santa-parade",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
   {
     "id": "imp-uxbridge-cosmos-2026-12-05-m00ao29Flh",
     "title": "Uxbridge Arena Themed Skate - Hockey Night",
@@ -234,25 +26,6 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-cosmos",
       "name": "The Uxbridge Cosmos",
       "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-12-05-D_Zr8jqvsF",
-    "title": "Uxbridge's Holiday Trail and Cindy Wood Christmas Crawl",
-    "date": "2026-12-05",
-    "time": "5:00pm – 8:00pm",
-    "location": "",
-    "description": "The Ultimate Winter Holiday Shopping Experience Throughout December, get your holiday shopping done in the small town of Uxbridge during our annual Christmas market event, at one of a kind boutiques, and dine at local restaurants in Uxbridge! Meet Santa Claus and discover the Holiday Charm of Uxbridge, enjoy the sounds of the season, and stellar Christmas lights featured in the shop windows, and…",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
     }
   },
   {
@@ -531,25 +304,6 @@ window.NDC.data.eventsImported =
       "id": "scugog-library",
       "name": "Scugog Memorial Public Library",
       "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-theatre-on-the-ridge-2026-12-10-JKn0BIwT67",
-    "title": "Animated Acting",
-    "date": "2026-12-10",
-    "time": "10:30am – 12:00pm",
-    "location": "",
-    "description": "Feel good, have fun and take a refreshed approach to stagecraft with unintimidating theatre games, vocal warm ups and acting exercises. Animated Acting activities are good for general physical and mental well-being, not just for actors honing their craft. By sharpening the mind and waking up the body, a stronger connection is created between the two. Animated Acting the perfect complement to…",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/animated-acting-5/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {
@@ -885,25 +639,6 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2026-12-12-DD0sfADXMc",
-    "title": "Uxbridge - Wilder & Walker, Moderate, Barb Anderson (Sat, December 12, 2026)",
-    "date": "2026-12-12",
-    "time": "9:30am",
-    "location": "",
-    "description": "Members, guests and non-members welcome. Non-members and new members unfamiliar with the trails are asked to contact (text or call) the hike leader before noon the day before to determine if this hike is suitable for you. ORTA Map 5; 9-10 km; 2.5hrs; Pace 4k/hr; Join us for a hike in the beautiful Wilder Forest and Walker Woods tracts. Wilder is quite hilly and Walker is more moderate. Please…",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://members.oakridgestrail.org/event-6913631",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {

@@ -3,52 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-12T22:19:27.100Z by tools/fetch-events.mjs
+// Generated 2026-12-13T21:47:19.563Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-cosmos-2026-12-05-m00ao29Flh",
-    "title": "Uxbridge Arena Themed Skate - Hockey Night",
-    "date": "2026-12-05",
-    "time": "7:00pm – 8:00pm",
-    "location": "Uxbridge Arena, 291 Brock Street West Uxbridge, Ontario, L9P 1G1",
-    "description": "",
-    "category": "Sports & rec",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/uxbridge-arena-themed-skate-movie-magic-3dj62-dct8n",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-beaverton-town-hall-players-2026-12-06-w4HxrNpuQY",
-    "title": "Characters of Christmas (Beaverton Town Hall Players)",
-    "date": "2026-12-06",
-    "time": "",
-    "location": "Beaverton Town Hall, Beaverton",
-    "description": "Holiday show with songs and puppets by the Beaverton Town Hall Players. Check show times with the Players. Tickets online through Zeffy, in person at Jack's Place For Kids, or cash at the door. Listing from bthp.ca.",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://www.bthp.ca/blog",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "beaverton-town-hall-players",
-      "name": "Beaverton Town Hall Players",
-      "page": "https://www.bthp.ca/blog"
-    }
-  },
   {
     "id": "imp-uxbridge-township-2026-12-07-lh2acptWYi",
     "title": "Indoor Walking Trail",
@@ -409,25 +369,6 @@ window.NDC.data.eventsImported =
       "id": "scugog-library",
       "name": "Scugog Memorial Public Library",
       "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-theatre-on-the-ridge-2026-12-11-IXBAv-Z3kr",
-    "title": "Moving Well",
-    "date": "2026-12-11",
-    "time": "9:30am – 11:00am",
-    "location": "",
-    "description": "This is the class to rebalance and re-energize from too much time behind your laptop or the demands of specialized or repetitive activities. Discover the benefits of “moving well” and realizing your full movement potential, including the value of incorporating stretch, strength and breathing into your body maintenance philosophy. This non-aerobic class works with gravity, body weight, breath and…",
-    "category": "Sports & rec",
-    "tags": [],
-    "url": "https://theatreontheridge.ca/event/moving-well-18/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "theatre-on-the-ridge",
-      "name": "Theatre on the Ridge",
-      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {
@@ -1614,7 +1555,7 @@ window.NDC.data.eventsImported =
     "date": "2027-01-01",
     "time": "9:30am",
     "location": "",
-    "description": "Members, guests and non-members welcome. Pre-registration is mandatory. Non-members and new members are asked to contact the hike leader by noon the day prior to determine if the hike is suitable for them. ORTA Map 5; ~10km; 2.5+ hrs; ~4.5k/hr. Pace, distance and duration may be adjusted depending on conditions. Join us for our first hike of the New Year in the beautiful Wilder Forest and Walker…",
+    "description": "Members only, and their guests are welcome. Pre-registration is mandatory. Registering guests online can be tricky. Please contact the hike leader to secure a spot for your guest(s). New members are also asked to contact the hike leader by noon the day prior to determine if the hike is suitable for them. ORTA Map 5; ~10km; 2.5+ hrs; 4.5 - 5k/hr. Pace, distance and duration may be adjusted…",
     "category": "Sports & rec",
     "tags": [
       "Registration required"

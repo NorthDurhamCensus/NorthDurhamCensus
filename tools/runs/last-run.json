@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-12T22:19:27.100Z",
-  "kept": 130,
+  "at": "2026-12-13T21:47:19.563Z",
+  "kept": 127,
   "duplicates": 5,
   "statuses": {
-    "working": 12,
+    "working": 11,
     "blocked": 1,
-    "empty": 2,
+    "empty": 3,
     "quiet": 1
   },
   "sources": [
@@ -68,10 +68,10 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 36,
+      "count": 32,
       "kept": 8,
       "error": null,
-      "filtered": 4
+      "filtered": 2
     },
     {
       "id": "scugog-library",
@@ -96,8 +96,8 @@
       "name": "The Uxbridge Cosmos",
       "status": "working",
       "ok": true,
-      "count": 35,
-      "kept": 6,
+      "count": 33,
+      "kept": 5,
       "error": null
     },
     {
@@ -131,10 +131,10 @@
     {
       "id": "theatre-on-the-ridge",
       "name": "Theatre on the Ridge",
-      "status": "working",
+      "status": "empty",
       "ok": true,
-      "count": 1,
-      "kept": 1,
+      "count": 0,
+      "kept": 0,
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "status": "working",
       "ok": true,
       "count": 6,
-      "kept": 4,
+      "kept": 3,
       "error": null
     }
   ]

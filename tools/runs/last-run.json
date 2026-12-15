@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T21:47:19.563Z",
+  "at": "2026-12-15T01:57:46.797Z",
   "kept": 127,
   "duplicates": 5,
   "statuses": {
@@ -15,7 +15,7 @@
       "status": "working",
       "ok": true,
       "count": 385,
-      "kept": 41,
+      "kept": 40,
       "error": null
     },
     {
@@ -70,8 +70,7 @@
       "ok": true,
       "count": 32,
       "kept": 8,
-      "error": null,
-      "filtered": 2
+      "error": null
     },
     {
       "id": "scugog-library",
@@ -114,10 +113,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 8,
-      "kept": 2,
+      "count": 7,
+      "kept": 3,
       "error": null,
-      "filtered": 6
+      "filtered": 4
     },
     {
       "id": "ontario-conservation-areas",

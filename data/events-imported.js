@@ -3,34 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-13T21:47:19.563Z by tools/fetch-events.mjs
+// Generated 2026-12-15T01:57:46.797Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-township-2026-12-07-lh2acptWYi",
-    "title": "Indoor Walking Trail",
-    "date": "2026-12-07",
-    "time": "6:00pm – 8:00pm",
-    "location": "Uxbridge Secondary School (127 Planks Lane)",
-    "description": "Looking for a fun way to stay active this fall and winter? Join fellow community members on the Indoor Walking Trail! Stay warm while getting your steps in, meeting new people, and enjoying some light exercise. Everyone is welcome, and all ages are invited to participate! $40 membership fee or $5 drop-in fee.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
   {
     "id": "imp-brock-library-guide-2026-12-08-k0Il1pVhyt",
     "title": "After School Adventures (Kindergarten to Grade 5)",
@@ -1080,6 +1058,25 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-oak-ridges-trail-2026-12-18-fmOpNIW4es",
+    "title": "Uxbridge - Brookdale Trail, Mod - fast, Anna Sunn (Fri, December 18, 2026)",
+    "date": "2026-12-18",
+    "time": "9:30am",
+    "location": "",
+    "description": "Uxbridge Town Trail; Picturesque trail with pretty streams and scenic views. A short section will be along a quiet country road ... a hidden gem in Uxbridge. 10km; 2.5 hrs; moderate to fast pace; Some hills. Arrive at 9:15 am for a 9:30 am start. Meet in the Elgin Park parking lot, the west side at 180 Main Street South (Concession 7). South of Mill St and north of Elgin Park Drive. Be prepared…",
+    "category": "Outdoors",
+    "tags": [],
+    "url": "https://members.oakridgestrail.org/event-5224372",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "oak-ridges-trail",
+      "name": "Oak Ridges Trail Association",
+      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {

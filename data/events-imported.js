@@ -3,33 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-16T02:24:49.087Z by tools/fetch-events.mjs
+// Generated 2026-12-16T17:19:55.137Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-scugog-library-2026-12-09-4bCSmPOREJ",
-    "title": "Babytime",
-    "date": "2026-12-09",
-    "time": "11:00am – 11:30am",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Songs, bounces and stories for babies (newborn to 16 months) with a parent or caregiver. Drop-in, no registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
   {
     "id": "imp-scugog-library-2026-12-09-W1Oanst1CM",
     "title": "Free 55+ Chair Yoga",
@@ -115,47 +94,6 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-09-HZZEMK66Zj",
-    "title": "Storytime Adventures",
-    "date": "2026-12-09",
-    "time": "10:00am – 11:00am",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Stories and activities for little ones, ages 0 and up. Bring your own snacks. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Learning",
-    "tags": [],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-09-Ic6mPDEkea",
-    "title": "Toddler Time",
-    "date": "2026-12-09",
-    "time": "10:00am – 10:45am",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "For toddlers 16 months to 3 years with a parent or caregiver. Drop-in, no registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
     }
   },
   {

@@ -3,98 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-15T01:57:46.797Z by tools/fetch-events.mjs
+// Generated 2026-12-16T02:24:49.087Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-brock-library-guide-2026-12-08-k0Il1pVhyt",
-    "title": "After School Adventures (Kindergarten to Grade 5)",
-    "date": "2026-12-08",
-    "time": "3:00pm – 4:00pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "A themed story and a hands-on STEAM activity for kids. Children 9 and under need a caregiver on site. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Learning",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-08-iCkR2BP-jd",
-    "title": "Creative Kids (Grades 1 to 5)",
-    "date": "2026-12-08",
-    "time": "6:15pm – 7:00pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Builds, missions and projects for kids. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-lake-scugog-historical-2026-12-08-funcZx7OJf",
-    "title": "LSHS Christmas Social",
-    "date": "2026-12-08",
-    "time": "7:00pm",
-    "location": "Lake Scugog Historical Society, Port Perry",
-    "description": "Lake Scugog Historical Society Christmas Social. No registration needed; arrive a few minutes early. Venue and details on the Society's event page.",
-    "category": "Community",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://lakescugoghistoricalsociety.com/event/lshs-christmas-social/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "lake-scugog-historical",
-      "name": "Lake Scugog Historical Society",
-      "page": "https://lakescugoghistoricalsociety.com/events-and-meetings/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-08-80bqHVwJhc",
-    "title": "Toddler Time",
-    "date": "2026-12-08",
-    "time": "10:00am – 10:45am",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "For toddlers 16 months to 3 years with a parent or caregiver. Drop-in, no registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
   {
     "id": "imp-scugog-library-2026-12-09-4bCSmPOREJ",
     "title": "Babytime",

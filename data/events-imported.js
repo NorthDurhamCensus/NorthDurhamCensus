@@ -3,99 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-16T17:19:55.137Z by tools/fetch-events.mjs
+// Generated 2026-12-17T13:17:03.682Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-scugog-library-2026-12-09-W1Oanst1CM",
-    "title": "Free 55+ Chair Yoga",
-    "date": "2026-12-09",
-    "time": "2:15pm – 3:15pm",
-    "location": "Rotary Room, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Free to attend: chair yoga for ages 55 and up, with Community Care. First-timers register with the instructor at the first class. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Sports & rec",
-    "tags": [
-      "Free",
-      "Seniors"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-09-547__W-2cd",
-    "title": "Free 55+ Exercise Class (Falls Prevention)",
-    "date": "2026-12-09",
-    "time": "1:00pm – 2:00pm",
-    "location": "Rotary Room, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Free to attend: exercise class for ages 55 and up, with Community Care. First-timers register with the instructor at the first class. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Seniors"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-09-4exeBzPQjQ",
-    "title": "Friendly Fiber Circle",
-    "date": "2026-12-09",
-    "time": "3:30pm – 4:30pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Knitting, crochet and fibre arts social group, all skill levels. Drop-in. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Arts & culture",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-12-09-8_yrtq1IE9",
-    "title": "Indoor Walking Trail",
-    "date": "2026-12-09",
-    "time": "6:00pm – 8:00pm",
-    "location": "Uxbridge Secondary School (127 Planks Lane)",
-    "description": "Looking for a fun way to stay active this fall and winter? Join fellow community members on the Indoor Walking Trail! Stay warm while getting your steps in, meeting new people, and enjoying some light exercise. Everyone is welcome, and all ages are invited to participate! $40 membership fee or $5 drop-in fee.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
   {
     "id": "imp-brock-library-guide-2026-12-10-QzUolCghbr",
     "title": "Reading Circle (SK to Grade 4)",
@@ -1526,6 +1439,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-theatre-on-the-ridge-2027-01-12-eArU37Cadx",
+    "title": "Scene Study",
+    "date": "2027-01-12",
+    "time": "10:30am – 12:00pm",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/scene-study-16/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
     "id": "imp-uxbridge-township-2027-01-13-Nlp9hspYMK",
     "title": "Indoor Walking Trail",
     "date": "2027-01-13",
@@ -1545,6 +1477,44 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-theatre-on-the-ridge-2027-01-14-Gh-6mct-xm",
+    "title": "Animated Acting",
+    "date": "2027-01-14",
+    "time": "10:30am – 12:00pm",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/animated-acting-6/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
+    "id": "imp-theatre-on-the-ridge-2027-01-15-cWOUG_4sD8",
+    "title": "Moving Well",
+    "date": "2027-01-15",
+    "time": "9:30am – 11:00am",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/moving-well-19/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {
@@ -1570,6 +1540,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-theatre-on-the-ridge-2027-01-19-914uOPr_V_",
+    "title": "Scene Study",
+    "date": "2027-01-19",
+    "time": "10:30am – 12:00pm",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/scene-study-17/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
     "id": "imp-uxbridge-township-2027-01-20-STX9hWuUIm",
     "title": "Indoor Walking Trail",
     "date": "2027-01-20",
@@ -1589,6 +1578,25 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-theatre-on-the-ridge-2027-01-21-2FXPeQqtTv",
+    "title": "Animated Acting",
+    "date": "2027-01-21",
+    "time": "10:30am – 12:00pm",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/animated-acting-7/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {
@@ -1627,6 +1635,25 @@ window.NDC.data.eventsImported =
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
       "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-theatre-on-the-ridge-2027-01-22-H1AIzXKRYi",
+    "title": "Moving Well",
+    "date": "2027-01-22",
+    "time": "9:30am – 11:00am",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/moving-well-20/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {
@@ -1709,6 +1736,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-theatre-on-the-ridge-2027-01-26-ITyqPDKoWr",
+    "title": "Scene Study",
+    "date": "2027-01-26",
+    "time": "10:30am – 12:00pm",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/scene-study-18/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
     "id": "imp-town-hall-1873-2027-01-27-pXzSG1Vz7S",
     "title": "In the Air: Phil Collins and Peter Gabriel",
     "date": "2027-01-27",
@@ -1750,6 +1796,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-theatre-on-the-ridge-2027-01-28-0lk3-gg-1d",
+    "title": "Animated Acting",
+    "date": "2027-01-28",
+    "time": "10:30am – 12:00pm",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/animated-acting-8/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
     "id": "imp-onstage-uxbridge-2027-01-28-5EfegpwsFo",
     "title": "Clue",
     "date": "2027-01-28",
@@ -1785,6 +1850,25 @@ window.NDC.data.eventsImported =
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
       "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-theatre-on-the-ridge-2027-01-29-M49EVF_qGZ",
+    "title": "Moving Well",
+    "date": "2027-01-29",
+    "time": "9:30am – 11:00am",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/moving-well-21/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {
@@ -1887,6 +1971,25 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-theatre-on-the-ridge-2027-02-02-UbVlj-Xtok",
+    "title": "Scene Study",
+    "date": "2027-02-02",
+    "time": "10:30am – 12:00pm",
+    "location": "",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://theatreontheridge.ca/event/scene-study-19/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "theatre-on-the-ridge",
+      "name": "Theatre on the Ridge",
+      "page": "https://theatreontheridge.ca/events/"
     }
   },
   {

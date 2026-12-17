@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-16T17:19:55.137Z",
-  "kept": 120,
+  "at": "2026-12-17T13:17:03.682Z",
+  "kept": 126,
   "duplicates": 5,
   "statuses": {
-    "working": 11,
+    "working": 12,
     "blocked": 1,
-    "empty": 3,
+    "empty": 2,
     "quiet": 1
   },
   "sources": [
@@ -15,7 +15,7 @@
       "status": "working",
       "ok": true,
       "count": 385,
-      "kept": 40,
+      "kept": 39,
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 19,
+      "kept": 18,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "working",
       "ok": true,
       "count": 28,
-      "kept": 12,
+      "kept": 10,
       "error": null
     },
     {
@@ -113,10 +113,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 6,
+      "count": 8,
       "kept": 3,
       "error": null,
-      "filtered": 3
+      "filtered": 5
     },
     {
       "id": "ontario-conservation-areas",
@@ -130,10 +130,10 @@
     {
       "id": "theatre-on-the-ridge",
       "name": "Theatre on the Ridge",
-      "status": "empty",
+      "status": "working",
       "ok": true,
-      "count": 0,
-      "kept": 0,
+      "count": 10,
+      "kept": 10,
       "error": null
     },
     {

@@ -6,393 +6,11 @@
 // These came from prose in an email rather than a calendar feed, so the
 // dates are read rather than given. Treat them as leads to check, not facts.
 //
-// Generated 2026-12-11T18:49:00.995Z
+// Generated 2026-12-18T18:50:03.848Z
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsEmail =
 [
-  {
-    "id": "eml-durham-happening-2026-12-04-g51HtFGhhH",
-    "title": "Elf: The Musical Jr.",
-    "date": "2026-12-04",
-    "time": "7:00pm",
-    "location": "Uxbridge Music Hall, Uxbridge",
-    "description": "",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://durhamhappening.ca/uxbridge",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-happening",
-      "name": "Durham Happening",
-      "page": "https://durhamhappening.ca/events",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-happening-2026-12-04-uowNNR3W-5",
-    "title": "USS Holiday Horns at The Second Wedge",
-    "date": "2026-12-04",
-    "time": "6:00pm",
-    "location": "The Second Wedge Brewing Co., Uxbridge",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://durhamhappening.ca/uxbridge",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-happening",
-      "name": "Durham Happening",
-      "page": "https://durhamhappening.ca/events",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-region-calendar-2026-12-05-JvzmkCGFTu",
-    "title": "Bakersville: An animated Gingerbread Village",
-    "date": "2026-12-05",
-    "time": "10:00am – 5:00pm",
-    "location": "Scugog Library",
-    "description": "Bakersville and Animated Gingerbread Village - see the magical gingerbread village at the Scugog Library . Free event for all ages",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly"
-    ],
-    "url": "https://calendar.durham.ca/default/Detail/2026-12-05-1000-Bakersville-An-animated-Gingerbread-Village",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-region-calendar",
-      "name": "Durham Region calendar",
-      "page": "https://calendar.durham.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-brock-township-2026-12-05-AAlkdcT-TB",
-    "title": "Craft & Bake Sale",
-    "date": "2026-12-05",
-    "time": "9:00am – 2:00pm",
-    "location": "Beaverton Legion Br 135",
-    "description": "Beaverton Legion Br 135 is hosting our annual Ladies Auxiliary Craft and Fundraising Bake Sale. Come out and join us and get a good start on your Christmas shopping and baking. Dec 5 from 9am-2pm. For vendor information contact Tracy Perry at tracyperry2015@outlook.com.",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://events.townshipofbrock.ca/default/Detail/2026-12-05-0900-Craft-amp-Bake-Sale",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "brock-township",
-      "name": "Township of Brock",
-      "page": "https://events.townshipofbrock.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-brock-township-2026-12-05-h_2Ila-8PV",
-    "title": "Craft & Bake Sale",
-    "date": "2026-12-05",
-    "time": "9:30am – 3:00pm",
-    "location": "Meeting Place & Log Cabin, 284 Simcoe St, Beaverton",
-    "description": "Beaverton Thorah Eldon Historical Society invite you to a Craft & Bake Sale being held at the Meeting Place & Log Cabin, 284 Simcoe St Beaverton Sat Dec 5th from 9:30 a.m. to 3:00 p.m. We will have craft vendors in both buildings and the Bake Sale will be held in the Log Cabin. All proceeds from the bake sale will go to the Beaverton Thorah Eldon Historical Society. All welcome!!",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://events.townshipofbrock.ca/default/Detail/2026-12-05-0930-Craft-amp-Bake-Sale",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "brock-township",
-      "name": "Township of Brock",
-      "page": "https://events.townshipofbrock.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-happening-2026-12-05-zw4gL6S1Sx",
-    "title": "Elf: The Musical Jr.",
-    "date": "2026-12-05",
-    "time": "7:00pm",
-    "location": "Uxbridge Music Hall, Uxbridge",
-    "description": "",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://durhamhappening.ca/uxbridge",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-happening",
-      "name": "Durham Happening",
-      "page": "https://durhamhappening.ca/events",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-brock-township-2026-12-05-x7rOj0tIG8",
-    "title": "Free \"Slightly Twisted\" Christmas Concert",
-    "date": "2026-12-05",
-    "time": "7:00pm",
-    "location": "Woodville United Church",
-    "description": "All Welcome to this community holiday concert with fun songs and humorous parodies of Christmas favourites at Woodville United Church. Brought to you by Pastor Troy & his Merry Band from United Community Ministry Collaborative Partners (Cannington, Woodville, Cambray, Oakwood). Free Admission; Refreshments provided; Elevator access If you would like to unsubscribe please click the link below:…",
-    "category": "Arts & culture",
-    "tags": [
-      "Free"
-    ],
-    "url": "https://events.townshipofbrock.ca/default/Detail/2026-12-05-1900-Free-Slightly-Twisted-Christmas-Concert",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "brock-township",
-      "name": "Township of Brock",
-      "page": "https://events.townshipofbrock.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-scugog-township-2026-12-05-q7EDVRSz9X",
-    "title": "Santa Claus Parade",
-    "date": "2026-12-05",
-    "time": "5:00pm – 7:00pm",
-    "location": "Scugog Fairgrounds",
-    "description": "The magic of the season is set to sparkle once again as the 2026 Santa Claus Parade rolls into town on Saturday, December 5th, 2026, beginning at 5:00 PM. Families, friends, and neighbours are invited to gather at the Scugog Fairgrounds, where the parade will officially kick off before winding its way through the community in a dazzling display of lights, music, and holiday cheer. Bundle up,…",
-    "category": "Community",
-    "tags": [
-      "Family-friendly"
-    ],
-    "url": "https://events.scugog.ca/tourism/Detail/2026-12-05-1700-Santa-Claus-Parade",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "scugog-township",
-      "name": "Township of Scugog",
-      "page": "https://events.scugog.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-happening-2026-12-05-IwAa53IHUR",
-    "title": "Sewing Christmas Stockings",
-    "date": "2026-12-05",
-    "time": "1:00pm",
-    "location": "Scugog Arts, Scugog",
-    "description": "",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://durhamhappening.ca/scugog",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-happening",
-      "name": "Durham Happening",
-      "page": "https://durhamhappening.ca/events",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-happening-2026-12-05-zAa5VLVNoT",
-    "title": "Sing-A-Long Xmas at The Second Wedge",
-    "date": "2026-12-05",
-    "time": "8:00pm",
-    "location": "The Second Wedge Brewing Co., Uxbridge",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://durhamhappening.ca/uxbridge",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-happening",
-      "name": "Durham Happening",
-      "page": "https://durhamhappening.ca/events",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-region-calendar-2026-12-06-btXDcJHq0r",
-    "title": "Bakersville: An animated Gingerbread Village",
-    "date": "2026-12-06",
-    "time": "1:00pm – 5:00pm",
-    "location": "Scugog Library",
-    "description": "Bakersville and Animated Gingerbread Village - see the magical gingerbread village at the Scugog Library . Free event for all ages",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly"
-    ],
-    "url": "https://calendar.durham.ca/default/Detail/2026-12-05-1000-Bakersville-An-animated-Gingerbread-Village",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-region-calendar",
-      "name": "Durham Region calendar",
-      "page": "https://calendar.durham.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-happening-2026-12-06-RDWLRHycj7",
-    "title": "Geoff Holt live at The Second Wedge",
-    "date": "2026-12-06",
-    "time": "3:00pm",
-    "location": "The Second Wedge Brewing Co., Uxbridge",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://durhamhappening.ca/uxbridge",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-happening",
-      "name": "Durham Happening",
-      "page": "https://durhamhappening.ca/events",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-region-calendar-2026-12-07-aYwSRpoxpM",
-    "title": "Bakersville: An animated Gingerbread Village",
-    "date": "2026-12-07",
-    "time": "10:00am – 6:00pm",
-    "location": "Scugog Library",
-    "description": "Bakersville and Animated Gingerbread Village - see the magical gingerbread village at the Scugog Library . Free event for all ages",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly"
-    ],
-    "url": "https://calendar.durham.ca/default/Detail/2026-12-05-1000-Bakersville-An-animated-Gingerbread-Village",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-region-calendar",
-      "name": "Durham Region calendar",
-      "page": "https://calendar.durham.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-region-calendar-2026-12-08-3RG9RXdEXX",
-    "title": "Bakersville: An animated Gingerbread Village",
-    "date": "2026-12-08",
-    "time": "10:00am – 9:00pm",
-    "location": "Scugog Library",
-    "description": "Bakersville and Animated Gingerbread Village - see the magical gingerbread village at the Scugog Library . Free event for all ages",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly"
-    ],
-    "url": "https://calendar.durham.ca/default/Detail/2026-12-05-1000-Bakersville-An-animated-Gingerbread-Village",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-region-calendar",
-      "name": "Durham Region calendar",
-      "page": "https://calendar.durham.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-region-calendar-2026-12-09-mRJG9dm7C0",
-    "title": "Bakersville: An animated Gingerbread Village",
-    "date": "2026-12-09",
-    "time": "10:00am – 6:00pm",
-    "location": "Scugog Library",
-    "description": "Bakersville and Animated Gingerbread Village - see the magical gingerbread village at the Scugog Library . Free event for all ages",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly"
-    ],
-    "url": "https://calendar.durham.ca/default/Detail/2026-12-05-1000-Bakersville-An-animated-Gingerbread-Village",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-region-calendar",
-      "name": "Durham Region calendar",
-      "page": "https://calendar.durham.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-region-calendar-2026-12-10-FNDJs46ES7",
-    "title": "Bakersville: An animated Gingerbread Village",
-    "date": "2026-12-10",
-    "time": "10:00am – 9:00pm",
-    "location": "Scugog Library",
-    "description": "Bakersville and Animated Gingerbread Village - see the magical gingerbread village at the Scugog Library . Free event for all ages",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly"
-    ],
-    "url": "https://calendar.durham.ca/default/Detail/2026-12-05-1000-Bakersville-An-animated-Gingerbread-Village",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-region-calendar",
-      "name": "Durham Region calendar",
-      "page": "https://calendar.durham.ca",
-      "via": "newsletter"
-    }
-  },
-  {
-    "id": "eml-durham-region-calendar-2026-12-11-TxDtV0c0eP",
-    "title": "Bakersville: An animated Gingerbread Village",
-    "date": "2026-12-11",
-    "time": "10:00am – 6:00pm",
-    "location": "Scugog Library",
-    "description": "Bakersville and Animated Gingerbread Village - see the magical gingerbread village at the Scugog Library . Free event for all ages",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly"
-    ],
-    "url": "https://calendar.durham.ca/default/Detail/2026-12-05-1000-Bakersville-An-animated-Gingerbread-Village",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "dateConfidence": "high",
-    "source": {
-      "id": "durham-region-calendar",
-      "name": "Durham Region calendar",
-      "page": "https://calendar.durham.ca",
-      "via": "newsletter"
-    }
-  },
   {
     "id": "eml-scugog-township-2026-12-11-5nN1dV_fc4",
     "title": "Vintage Holiday Weekend in Port Perry",
@@ -750,6 +368,297 @@ window.NDC.data.eventsEmail =
       "id": "durham-region-calendar",
       "name": "Durham Region calendar",
       "page": "https://calendar.durham.ca",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-durham-happening-2026-12-18-YfSpztIwJL",
+    "title": "The Nutcracker",
+    "date": "2026-12-18",
+    "time": "7:00pm",
+    "location": "Uxbridge Music Hall, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://durhamhappening.ca/uxbridge",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "durham-happening",
+      "name": "Durham Happening",
+      "page": "https://durhamhappening.ca/events",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-durham-happening-2026-12-19-a7_t0B0mmu",
+    "title": "Art Opening! Erin Le Page + Rebecca van Gennip",
+    "date": "2026-12-19",
+    "time": "12:00pm",
+    "location": "The Second Wedge Brewing Co., Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://durhamhappening.ca/uxbridge",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "durham-happening",
+      "name": "Durham Happening",
+      "page": "https://durhamhappening.ca/events",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-durham-region-calendar-2026-12-19-_HYtX4TfoY",
+    "title": "Bakersville: An animated Gingerbread Village",
+    "date": "2026-12-19",
+    "time": "10:00am – 5:00pm",
+    "location": "Scugog Library",
+    "description": "Bakersville and Animated Gingerbread Village - see the magical gingerbread village at the Scugog Library . Free event for all ages",
+    "category": "Learning",
+    "tags": [
+      "Free",
+      "Family-friendly"
+    ],
+    "url": "https://calendar.durham.ca/default/Detail/2026-12-19-1000-Bakersville-An-animated-Gingerbread-Village",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "durham-region-calendar",
+      "name": "Durham Region calendar",
+      "page": "https://calendar.durham.ca",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-brock-township-2026-12-19-byoJCG-1yC",
+    "title": "FAYC Presents: Jinglefest 2026",
+    "date": "2026-12-19",
+    "time": "2:00pm – 5:30pm",
+    "location": "",
+    "description": "PERFECT FOR THE WHOLE FAMILY! Join us as students from both the Young Company and FAYCompany take the stage together in a fully-staged holiday fundraiser concert in support of First Act Youth Company. After the show, the festivities continue with holiday mingling, selfies with Santa, hair tinsel, a raffle, and plenty of seasonal treats to get us all in the spirit. Our annual holiday fundraiser…",
+    "category": "Arts & culture",
+    "tags": [
+      "Family-friendly",
+      "Youth"
+    ],
+    "url": "https://events.townshipofbrock.ca/default/Detail/2026-12-19-1400-FAYC-Presents-Jinglefest-2026",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "brock-township",
+      "name": "Township of Brock",
+      "page": "https://events.townshipofbrock.ca",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-durham-happening-2026-12-19-EEXMnfRIsw",
+    "title": "The Nutcracker",
+    "date": "2026-12-19",
+    "time": "7:00pm",
+    "location": "Uxbridge Music Hall, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://durhamhappening.ca/uxbridge",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "durham-happening",
+      "name": "Durham Happening",
+      "page": "https://durhamhappening.ca/events",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-durham-happening-2026-12-19-6oSIXPpGPk",
+    "title": "Wedgemas! Julien Kelland live at The Second Wedge",
+    "date": "2026-12-19",
+    "time": "8:00pm",
+    "location": "The Second Wedge Brewing Co., Uxbridge",
+    "description": "",
+    "category": "Community",
+    "tags": [],
+    "url": "https://durhamhappening.ca/uxbridge",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "durham-happening",
+      "name": "Durham Happening",
+      "page": "https://durhamhappening.ca/events",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-scugog-township-2026-12-20--T9FoxFUdd",
+    "title": "Bakersville: An animated Gingerbread Village",
+    "date": "2026-12-20",
+    "time": "1:00pm – 5:00pm",
+    "location": "",
+    "description": "All ages will enjoy this free event. See the magical gingerbread village during regular library hours",
+    "category": "Learning",
+    "tags": [
+      "Free",
+      "Family-friendly"
+    ],
+    "url": "https://events.scugog.ca/tourism/Detail/2026-12-19-1000-Bakersville-An-animated-Gingerbread-Village",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "scugog-township",
+      "name": "Township of Scugog",
+      "page": "https://events.scugog.ca",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-durham-happening-2026-12-20-ZtfuJhTcSs",
+    "title": "Dancebridge Holiday Dance Revue",
+    "date": "2026-12-20",
+    "time": "1:30pm",
+    "location": "Town Hall 1873, Scugog",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://durhamhappening.ca/scugog",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "durham-happening",
+      "name": "Durham Happening",
+      "page": "https://durhamhappening.ca/events",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-durham-happening-2026-12-20-YZcMX0iqLN",
+    "title": "Matt Gunn live at The Second Wedge",
+    "date": "2026-12-20",
+    "time": "3:00pm",
+    "location": "The Second Wedge Brewing Co., Uxbridge",
+    "description": "",
+    "category": "Community",
+    "tags": [],
+    "url": "https://durhamhappening.ca/uxbridge",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "durham-happening",
+      "name": "Durham Happening",
+      "page": "https://durhamhappening.ca/events",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-scugog-township-2026-12-21-u3KazF-uZu",
+    "title": "Bakersville: An animated Gingerbread Village",
+    "date": "2026-12-21",
+    "time": "10:00am – 6:00pm",
+    "location": "",
+    "description": "All ages will enjoy this free event. See the magical gingerbread village during regular library hours",
+    "category": "Learning",
+    "tags": [
+      "Free",
+      "Family-friendly"
+    ],
+    "url": "https://events.scugog.ca/tourism/Detail/2026-12-19-1000-Bakersville-An-animated-Gingerbread-Village",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "scugog-township",
+      "name": "Township of Scugog",
+      "page": "https://events.scugog.ca",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-scugog-township-2026-12-22-UOkBpE7CPs",
+    "title": "Bakersville: An animated Gingerbread Village",
+    "date": "2026-12-22",
+    "time": "10:00am – 9:00pm",
+    "location": "",
+    "description": "All ages will enjoy this free event. See the magical gingerbread village during regular library hours",
+    "category": "Learning",
+    "tags": [
+      "Free",
+      "Family-friendly"
+    ],
+    "url": "https://events.scugog.ca/tourism/Detail/2026-12-19-1000-Bakersville-An-animated-Gingerbread-Village",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "scugog-township",
+      "name": "Township of Scugog",
+      "page": "https://events.scugog.ca",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-scugog-township-2026-12-23-xjZNqb5IQL",
+    "title": "Bakersville: An animated Gingerbread Village",
+    "date": "2026-12-23",
+    "time": "10:00am – 6:00pm",
+    "location": "",
+    "description": "All ages will enjoy this free event. See the magical gingerbread village during regular library hours Thank you [This is an automated email notification - please do not reply] Unsubscribe",
+    "category": "Learning",
+    "tags": [
+      "Free",
+      "Family-friendly"
+    ],
+    "url": "https://events.scugog.ca/tourism/Detail/2026-12-19-1000-Bakersville-An-animated-Gingerbread-Village",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "scugog-township",
+      "name": "Township of Scugog",
+      "page": "https://events.scugog.ca",
+      "via": "newsletter"
+    }
+  },
+  {
+    "id": "eml-brock-township-2026-12-23-GCO_CDPoB2",
+    "title": "Brock-Georgina Probus Club Meeting",
+    "date": "2026-12-23",
+    "time": "10:00am – 12:00pm",
+    "location": "Udora Community Centre",
+    "description": "Brock-Georgina Probus Club is a group of retired and semi retired individuals in Brock and Georgina, Ontario who are interested in enjoying a fun social network! Come and join us! We meet at Udora Community Centre the third Wednesday of the month. Contact us at lakesimcoearea@gmail.com If you would like to unsubscribe please click the link below:…",
+    "category": "Community",
+    "tags": [],
+    "url": "https://events.townshipofbrock.ca/default/Detail/2026-12-23-1000-Brock-Georgina-Probus-Club-Meeting",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "dateConfidence": "high",
+    "source": {
+      "id": "brock-township",
+      "name": "Township of Brock",
+      "page": "https://events.townshipofbrock.ca",
       "via": "newsletter"
     }
   }

@@ -3,74 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-17T13:17:03.682Z by tools/fetch-events.mjs
+// Generated 2026-12-18T12:54:30.731Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-brock-library-guide-2026-12-10-QzUolCghbr",
-    "title": "Reading Circle (SK to Grade 4)",
-    "date": "2026-12-10",
-    "time": "6:15pm – 7:00pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Children read with a trained Reading Buddy, then stories and literacy games. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-10-XDHS8cNJFO",
-    "title": "Scrooged Again! Interactive Dinner Theatre",
-    "date": "2026-12-10",
-    "time": "6:00pm – 8:30pm",
-    "location": "Jesters Court Pub & Eatery, 279 Queen Street Scugog, Ontario, L9L 1B9",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/jesters-scrooged-1",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-10-VGqQhCvGfD",
-    "title": "Writer in Residence: One-on-One Sessions",
-    "date": "2026-12-10",
-    "time": "4:30pm – 7:30pm",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Individual appointments with writer in residence Lucy E.M. Black about your own writing. Registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Registration required"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
   {
     "id": "imp-beaverton-town-hall-players-2026-12-11-xEYm0DUI13",
     "title": "Characters of Christmas (Beaverton Town Hall Players)",

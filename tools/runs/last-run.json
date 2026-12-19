@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-18T12:54:30.731Z",
-  "kept": 123,
+  "at": "2026-12-19T12:21:02.046Z",
+  "kept": 117,
   "duplicates": 5,
   "statuses": {
     "working": 12,
@@ -42,7 +42,7 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 17,
+      "kept": 15,
       "error": null
     },
     {
@@ -68,8 +68,8 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 32,
-      "kept": 7,
+      "count": 31,
+      "kept": 6,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "working",
       "ok": true,
       "count": 28,
-      "kept": 9,
+      "kept": 8,
       "error": null
     },
     {
@@ -113,8 +113,8 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 8,
-      "kept": 3,
+      "count": 7,
+      "kept": 2,
       "error": null,
       "filtered": 5
     },
@@ -151,7 +151,7 @@
       "status": "working",
       "ok": true,
       "count": 6,
-      "kept": 3,
+      "kept": 2,
       "error": null
     }
   ]

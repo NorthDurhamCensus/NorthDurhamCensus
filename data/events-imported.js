@@ -3,117 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-18T12:54:30.731Z by tools/fetch-events.mjs
+// Generated 2026-12-19T12:21:02.046Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-beaverton-town-hall-players-2026-12-11-xEYm0DUI13",
-    "title": "Characters of Christmas (Beaverton Town Hall Players)",
-    "date": "2026-12-11",
-    "time": "",
-    "location": "Beaverton Town Hall, Beaverton",
-    "description": "Holiday show with songs and puppets by the Beaverton Town Hall Players. Check show times with the Players. Tickets online through Zeffy, in person at Jack's Place For Kids, or cash at the door. Listing from bthp.ca.",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://www.bthp.ca/blog",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "beaverton-town-hall-players",
-      "name": "Beaverton Town Hall Players",
-      "page": "https://www.bthp.ca/blog"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-11-7d8Nny4ofQ",
-    "title": "Free 55+ Exercise Class (Falls Prevention)",
-    "date": "2026-12-11",
-    "time": "1:00pm – 2:00pm",
-    "location": "Rotary Room, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Free to attend: exercise class for ages 55 and up, with Community Care. First-timers register with the instructor at the first class. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Seniors"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-11-oIDxsnDeun",
-    "title": "Reading Circle (SK to Grade 4)",
-    "date": "2026-12-11",
-    "time": "4:15pm – 5:00pm",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Children read with a trained Reading Buddy, then stories and literacy games. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-11-7qwab73n5q",
-    "title": "Storytime (ages 0 to 5)",
-    "date": "2026-12-11",
-    "time": "10:15am – 11:00am",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "A story and play time for children ages 0 to 5. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-11-o8A8FDlcDK",
-    "title": "Vintage Holiday Weekend in Downtown Port Perry",
-    "date": "2026-12-11",
-    "time": "10:00am – 8:00pm",
-    "location": "193 Queen Street Port Perry, ON, L9L 1B9",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/vintage-holiday-weekend-11",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
   {
     "id": "imp-sideroads-of-scugog-2026-12-12-qfWCWcK5X5",
     "title": "Adventures with Santa at Willowtree Farm",
@@ -761,25 +656,6 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2026-12-18-fmOpNIW4es",
-    "title": "Uxbridge - Brookdale Trail, Mod - fast, Anna Sunn (Fri, December 18, 2026)",
-    "date": "2026-12-18",
-    "time": "9:30am",
-    "location": "",
-    "description": "Uxbridge Town Trail; Picturesque trail with pretty streams and scenic views. A short section will be along a quiet country road ... a hidden gem in Uxbridge. 10km; 2.5 hrs; moderate to fast pace; Some hills. Arrive at 9:15 am for a 9:30 am start. Meet in the Elgin Park parking lot, the west side at 180 Main Street South (Concession 7). South of Mill St and north of Elgin Park Drive. Be prepared…",
-    "category": "Outdoors",
-    "tags": [],
-    "url": "https://members.oakridgestrail.org/event-5224372",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {

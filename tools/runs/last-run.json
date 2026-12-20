@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-19T12:21:02.046Z",
-  "kept": 117,
+  "at": "2026-12-20T12:27:53.023Z",
+  "kept": 98,
   "duplicates": 5,
   "statuses": {
-    "working": 12,
-    "blocked": 1,
-    "empty": 2,
-    "quiet": 1
+    "working": 11,
+    "blocked": 3,
+    "failed": 1,
+    "empty": 1
   },
   "sources": [
     {
@@ -30,11 +30,11 @@
     {
       "id": "brock-libraries",
       "name": "Brock Township Public Library",
-      "status": "empty",
-      "ok": true,
+      "status": "blocked",
+      "ok": false,
       "count": 0,
       "kept": 0,
-      "error": null
+      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
     },
     {
       "id": "brock-library-guide",
@@ -42,17 +42,17 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 15,
+      "kept": 12,
       "error": null
     },
     {
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
-      "status": "working",
-      "ok": true,
-      "count": 10,
-      "kept": 10,
-      "error": null
+      "status": "failed",
+      "ok": false,
+      "count": 0,
+      "kept": 0,
+      "error": "fetch failed"
     },
     {
       "id": "uxbridge-library",
@@ -69,7 +69,7 @@
       "status": "working",
       "ok": true,
       "count": 31,
-      "kept": 6,
+      "kept": 3,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "status": "working",
       "ok": true,
       "count": 28,
-      "kept": 8,
+      "kept": 7,
       "error": null
     },
     {
@@ -95,18 +95,18 @@
       "name": "The Uxbridge Cosmos",
       "status": "working",
       "ok": true,
-      "count": 31,
-      "kept": 5,
+      "count": 30,
+      "kept": 4,
       "error": null
     },
     {
       "id": "lsrca",
       "name": "Lake Simcoe Region Conservation Authority",
-      "status": "quiet",
-      "ok": true,
-      "count": 10,
+      "status": "blocked",
+      "ok": false,
+      "count": 0,
       "kept": 0,
-      "error": null
+      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
     },
     {
       "id": "oak-ridges-trail",
@@ -151,7 +151,7 @@
       "status": "working",
       "ok": true,
       "count": 6,
-      "kept": 2,
+      "kept": 1,
       "error": null
     }
   ]

@@ -3,90 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-20T12:27:53.023Z by tools/fetch-events.mjs
-// Sources: Township of Uxbridge, Brock Township Public Library, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
+// Generated 2026-12-21T15:36:02.658Z by tools/fetch-events.mjs
+// Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-beaverton-town-hall-players-2026-12-13-klhGWUIKH4",
-    "title": "Characters of Christmas (Beaverton Town Hall Players)",
-    "date": "2026-12-13",
-    "time": "",
-    "location": "Beaverton Town Hall, Beaverton",
-    "description": "Holiday show with songs and puppets by the Beaverton Town Hall Players. Check show times with the Players. Tickets online through Zeffy, in person at Jack's Place For Kids, or cash at the door. Listing from bthp.ca.",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids"
-    ],
-    "url": "https://www.bthp.ca/blog",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "beaverton-town-hall-players",
-      "name": "Beaverton Town Hall Players",
-      "page": "https://www.bthp.ca/blog"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-12-13-cf90kYz0Xq",
-    "title": "Gingerbread Cookie Decorating",
-    "date": "2026-12-13",
-    "time": "",
-    "location": "Zehrs Uxbridge",
-    "description": "Donation of a non perishable food item 11-12pm 1-2pm",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-uxbridge-cosmos-2026-12-13-Cm7BLP4_e-",
-    "title": "Historic Leaskdale Church Annual Christmas Service",
-    "date": "2026-12-13",
-    "time": "2:00pm – 4:30pm",
-    "location": "Historic Leaskdale Church, 11850 Regional Road 1 Leaskdale",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/historic-leaskdale-church-annual-christmas-service",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-13-RypBB1p9nZ",
-    "title": "Vintage Holiday Weekend in Downtown Port Perry",
-    "date": "2026-12-13",
-    "time": "11:00am – 4:00pm",
-    "location": "193 Queen Street Port Perry, ON, L9L 1B9",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/vintage-holiday-weekend-13",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
   {
     "id": "imp-uxbridge-cosmos-2026-12-14-o9jE9kcD_b",
     "title": "Handel’s ‘Messiah’",
@@ -1227,6 +1149,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-onstage-uxbridge-2027-01-21-GzHeTNFwRr",
+    "title": "Clue",
+    "date": "2027-01-21",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "Opening Night!",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-22-MzMhf9Z9nP",
+    "title": "Clue",
+    "date": "2027-01-22",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-2/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
     "id": "imp-theatre-on-the-ridge-2027-01-22-H1AIzXKRYi",
     "title": "Moving Well",
     "date": "2027-01-22",
@@ -1243,6 +1203,63 @@ window.NDC.data.eventsImported =
       "id": "theatre-on-the-ridge",
       "name": "Theatre on the Ridge",
       "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-23-QtOcj7U5xi",
+    "title": "Clue",
+    "date": "2027-01-23",
+    "time": "2:00pm – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-3/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-23-MgvQzfsc7W",
+    "title": "Clue",
+    "date": "2027-01-23",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-5/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-24-ivSfEjD1_X",
+    "title": "Clue",
+    "date": "2027-01-24",
+    "time": "2:00pm – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-4/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -1347,6 +1364,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-onstage-uxbridge-2027-01-28-5EfegpwsFo",
+    "title": "Clue",
+    "date": "2027-01-28",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-6/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-29-m-kcH2pq63",
+    "title": "Clue",
+    "date": "2027-01-29",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-10/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
     "id": "imp-theatre-on-the-ridge-2027-01-29-M49EVF_qGZ",
     "title": "Moving Well",
     "date": "2027-01-29",
@@ -1363,6 +1418,44 @@ window.NDC.data.eventsImported =
       "id": "theatre-on-the-ridge",
       "name": "Theatre on the Ridge",
       "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-30-_j37Nr1x3C",
+    "title": "Clue",
+    "date": "2027-01-30",
+    "time": "2:00am – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-8/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-30-e39QmhXzaz",
+    "title": "Clue",
+    "date": "2027-01-30",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-9/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -1918,6 +2011,25 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-04-01--ANmd0yl_q",
+    "title": "Rock of Ages",
+    "date": "2027-04-01",
+    "time": "7:30pm – 10:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "Opening Night!",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/rock-of-ages/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {

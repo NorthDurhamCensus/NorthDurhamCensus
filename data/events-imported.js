@@ -3,53 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-21T15:36:02.658Z by tools/fetch-events.mjs
+// Generated 2026-12-22T14:12:34.972Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-cosmos-2026-12-14-o9jE9kcD_b",
-    "title": "Handel’s ‘Messiah’",
-    "date": "2026-12-14",
-    "time": "7:00pm – 11:00pm",
-    "location": "Uxbridge Baptist Church, 231 Brock Street West Uxbridge, Ontario, L9P 1B1",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/uxbridge-messiah",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-12-14-XNuvjYW59j",
-    "title": "Indoor Walking Trail",
-    "date": "2026-12-14",
-    "time": "6:00pm – 8:00pm",
-    "location": "Uxbridge Secondary School (127 Planks Lane)",
-    "description": "Looking for a fun way to stay active this fall and winter? Join fellow community members on the Indoor Walking Trail! Stay warm while getting your steps in, meeting new people, and enjoying some light exercise. Everyone is welcome, and all ages are invited to participate! $40 membership fee or $5 drop-in fee.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
   {
     "id": "imp-brock-library-guide-2026-12-15-v2lpxJzWSb",
     "title": "Blue Christmas: Cards for First Responders",

@@ -3,97 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-22T14:12:34.972Z by tools/fetch-events.mjs
+// Generated 2026-12-23T13:56:02.550Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-brock-library-guide-2026-12-15-v2lpxJzWSb",
-    "title": "Blue Christmas: Cards for First Responders",
-    "date": "2026-12-15",
-    "time": "3:00pm – 8:00pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Make holiday cards to thank local police, firefighters, paramedics and dispatchers. Drop-in, all ages. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Learning",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-15-ipLwYIVdke",
-    "title": "Creative Kids (Grades 1 to 5)",
-    "date": "2026-12-15",
-    "time": "6:15pm – 7:00pm",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Builds, missions and projects for kids. Registration required for the series; spaces are limited. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-uxbridge-cosmos-2026-12-15-cXgMl4EDJV",
-    "title": "Handel’s ‘Messiah’",
-    "date": "2026-12-15",
-    "time": "7:00pm – 11:00pm",
-    "location": "Uxbridge Baptist Church, 231 Brock Street West Uxbridge, Ontario, L9P 1B1",
-    "description": "",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/uxbridge-messiah-d3e6h",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-15-mXx-cCW3CE",
-    "title": "Toddler Time",
-    "date": "2026-12-15",
-    "time": "10:00am – 10:45am",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "For toddlers 16 months to 3 years with a parent or caregiver. Drop-in, no registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
   {
     "id": "imp-scugog-library-2026-12-16-L3LqM3uOY7",
     "title": "Babytime",
@@ -624,6 +539,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-sideroads-of-scugog-2026-12-23-qloy5zeuoq",
+    "title": "Trivia Night at Old Flame Brewery",
+    "date": "2026-12-23",
+    "time": "6:30pm – 7:30pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/old-flame-trivia-6",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-sideroads-of-scugog-2026-12-24-GLrgn5HNBw",
+    "title": "Small Town Open Mic at Old Flame Brewery",
+    "date": "2026-12-24",
+    "time": "7:00pm – 10:00pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/sca-open-mic-1",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
     "id": "imp-town-hall-1873-2026-12-27-4pEK-SCgkm",
     "title": "Snow White the Panto",
     "date": "2026-12-27",
@@ -801,6 +754,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-sideroads-of-scugog-2026-12-30-TeMNFYFQSv",
+    "title": "Trivia Night at Old Flame Brewery",
+    "date": "2026-12-30",
+    "time": "6:30pm – 7:30pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/old-flame-trivia-2",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-sideroads-of-scugog-2026-12-31-Os9wInKziw",
+    "title": "Small Town Open Mic at Old Flame Brewery",
+    "date": "2026-12-31",
+    "time": "7:00pm – 10:00pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/sca-open-mic-7",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
     "id": "imp-town-hall-1873-2026-12-31-3sdYvDnlNp",
     "title": "Snow White the Panto",
     "date": "2026-12-31",
@@ -906,6 +897,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-sideroads-of-scugog-2027-01-06-1MoCORTdGR",
+    "title": "WEDNESDAYS - Trivia Night at Old Flame Brewery",
+    "date": "2027-01-06",
+    "time": "6:30pm – 7:30pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/old-flame-trivia-1",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-sideroads-of-scugog-2027-01-07-_3kuunwmDC",
+    "title": "Small Town Open Mic at Old Flame Brewery",
+    "date": "2027-01-07",
+    "time": "7:00pm – 10:00pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/sca-open-mic-6",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
     "id": "imp-town-hall-1873-2027-01-08-zYZebdWfhe",
     "title": "Mudmen in Concert",
     "date": "2027-01-08",
@@ -944,6 +973,25 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-sideroads-of-scugog-2027-01-12-Ip7r2GWGra",
+    "title": "Portrait Drawing & Painting at Meta4 Comtemporary Craft Gallery",
+    "date": "2027-01-12",
+    "time": "1:00pm – 3:30pm",
+    "location": "Meta4 Gallery, 200 Queen Street Port Perry, ON, L9L 1B9",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/meta4-portrait-painting-sep9",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
     }
   },
   {
@@ -988,6 +1036,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-sideroads-of-scugog-2027-01-13-WjmFoqHjQI",
+    "title": "WEDNESDAYS - Trivia Night at Old Flame Brewery",
+    "date": "2027-01-13",
+    "time": "6:30pm – 7:30pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/old-flame-trivia-7",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
     "id": "imp-theatre-on-the-ridge-2027-01-14-Gh-6mct-xm",
     "title": "Animated Acting",
     "date": "2027-01-14",
@@ -1004,6 +1071,25 @@ window.NDC.data.eventsImported =
       "id": "theatre-on-the-ridge",
       "name": "Theatre on the Ridge",
       "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
+    "id": "imp-sideroads-of-scugog-2027-01-14-qZL8HuG9RZ",
+    "title": "Small Town Open Mic at Old Flame Brewery",
+    "date": "2027-01-14",
+    "time": "7:00pm – 10:00pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/sca-open-mic-8",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
     }
   },
   {
@@ -1089,6 +1175,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-sideroads-of-scugog-2027-01-20-_hi-YlQyd7",
+    "title": "Trivia Night at Old Flame Brewery",
+    "date": "2027-01-20",
+    "time": "6:30pm – 7:30pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/old-flame-trivia-4",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
     "id": "imp-theatre-on-the-ridge-2027-01-21-2FXPeQqtTv",
     "title": "Animated Acting",
     "date": "2027-01-21",
@@ -1124,6 +1229,25 @@ window.NDC.data.eventsImported =
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
       "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-sideroads-of-scugog-2027-01-21-_rImiQnzRf",
+    "title": "THURSDAYS - Small Town Open Mic at Old Flame Brewery",
+    "date": "2027-01-21",
+    "time": "7:00pm – 8:00pm",
+    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
+    "description": "",
+    "category": "Food & farms",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/sca-open-mic-4",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
     }
   },
   {
@@ -1200,6 +1324,25 @@ window.NDC.data.eventsImported =
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
       "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-sideroads-of-scugog-2027-01-23-EUraugBujD",
+    "title": "Dry Felting Workshop - Animal & Pet Portrait at META4 Gallery",
+    "date": "2027-01-23",
+    "time": "9:30am – 1:30pm",
+    "location": "META4 Contemporary Craft Gallery, 200 Queen Street Port Perry, ON, L9L 1B9",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/meta4-dry-felting-2",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
     }
   },
   {
@@ -1457,6 +1600,25 @@ window.NDC.data.eventsImported =
       "id": "town-hall-1873",
       "name": "Town Hall 1873",
       "page": "https://app.arts-people.com/index.php?ticketing=townh"
+    }
+  },
+  {
+    "id": "imp-sideroads-of-scugog-2027-01-31-AxZ2jlJAKv",
+    "title": "Flower Trio with Sarah Fournier Glass",
+    "date": "2027-01-31",
+    "time": "10:00am – 4:00pm",
+    "location": "META4 Gallery, 200 Queen Street Port Perry, Ontario, L9L 1B9",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://www.sideroadsofscugog.ca/events/bonnie-thomson-fused-glass-feb8",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "sideroads-of-scugog",
+      "name": "Sideroads of Scugog",
+      "page": "https://www.sideroadsofscugog.ca/events"
     }
   },
   {

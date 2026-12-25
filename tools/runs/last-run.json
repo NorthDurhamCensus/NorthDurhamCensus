@@ -1,12 +1,13 @@
 {
-  "at": "2026-12-24T13:59:21.340Z",
-  "kept": 104,
+  "at": "2026-12-25T13:57:02.585Z",
+  "kept": 93,
   "duplicates": 5,
   "statuses": {
-    "working": 11,
-    "blocked": 1,
-    "empty": 2,
-    "quiet": 2
+    "working": 10,
+    "blocked": 3,
+    "failed": 1,
+    "empty": 1,
+    "quiet": 1
   },
   "sources": [
     {
@@ -30,11 +31,11 @@
     {
       "id": "brock-libraries",
       "name": "Brock Township Public Library",
-      "status": "empty",
-      "ok": true,
+      "status": "blocked",
+      "ok": false,
       "count": 0,
       "kept": 0,
-      "error": null
+      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
     },
     {
       "id": "brock-library-guide",
@@ -42,17 +43,17 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 8,
+      "kept": 7,
       "error": null
     },
     {
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
-      "status": "working",
-      "ok": true,
-      "count": 10,
-      "kept": 10,
-      "error": null
+      "status": "failed",
+      "ok": false,
+      "count": 0,
+      "kept": 0,
+      "error": "fetch failed"
     },
     {
       "id": "uxbridge-library",
@@ -68,7 +69,7 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 43,
+      "count": 42,
       "kept": 15,
       "error": null
     },
@@ -102,11 +103,11 @@
     {
       "id": "lsrca",
       "name": "Lake Simcoe Region Conservation Authority",
-      "status": "quiet",
-      "ok": true,
-      "count": 10,
+      "status": "blocked",
+      "ok": false,
+      "count": 0,
       "kept": 0,
-      "error": null
+      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
     },
     {
       "id": "oak-ridges-trail",

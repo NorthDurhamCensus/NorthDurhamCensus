@@ -38,7 +38,8 @@ export const NORTH_DURHAM = [
   "lake scugog", "beaver river", "trent-severn", "pefferlaw",
   "wooden sticks", "old flame", "manilla", "scugog shores",
   "castle john",          // Castle John's pub, Scugog St, Port Perry (either apostrophe)
-  "willowtree farm", "great blue heron"
+  "willowtree farm", "great blue heron",
+  "uxpool"                // Uxbridge's indoor pool, Victoria Dr, Uxbridge
 ];
 
 /**

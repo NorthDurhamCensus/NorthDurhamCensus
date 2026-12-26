@@ -3,96 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-25T13:57:02.585Z by tools/fetch-events.mjs
+// Generated 2026-12-26T13:16:08.272Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-scugog-library-2026-12-18-WGQMfLrgMU",
-    "title": "Free 55+ Exercise Class (Falls Prevention)",
-    "date": "2026-12-18",
-    "time": "1:00pm – 2:00pm",
-    "location": "Rotary Room, Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Free to attend: exercise class for ages 55 and up, with Community Care. First-timers register with the instructor at the first class. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Seniors"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-18-uaFlc0kGy2",
-    "title": "Junior Book Club (Grades 4 to 8)",
-    "date": "2026-12-18",
-    "time": "4:00pm – 5:00pm",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Monthly book club for kids: games, activities and discussion. Drop-in. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Arts & culture",
-    "tags": [
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-18-QYh_YY4HSA",
-    "title": "PJ and Pancakes Storytime",
-    "date": "2026-12-18",
-    "time": "10:15am – 11:00am",
-    "location": "Beaverton Branch, Brock Township Public Library, 401 Simcoe St, Beaverton",
-    "description": "Holiday storytime in PJs, with pancakes. Registration required. From the Brock Township Public Library program guide; details from the branch (beavertonbranch@brocklibraries.ca, 705-426-9283).",
-    "category": "Learning",
-    "tags": [
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-18-MdlEBv_evJ",
-    "title": "Scrooged Again! Interactive Dinner Theatre",
-    "date": "2026-12-18",
-    "time": "6:00pm – 8:30pm",
-    "location": "Jesters Court Pub & Eatery, 279 Queen Street Scugog, Ontario, L9L 1B9",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/jesters-scrooged-2",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
   {
     "id": "imp-brock-library-guide-2026-12-19-oGS7BJwoFS",
     "title": "A Cozy Cookie Storytime",

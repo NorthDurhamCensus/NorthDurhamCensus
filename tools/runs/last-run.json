@@ -1,11 +1,10 @@
 {
-  "at": "2026-12-25T13:57:02.585Z",
-  "kept": 93,
+  "at": "2026-12-26T13:16:08.272Z",
+  "kept": 89,
   "duplicates": 5,
   "statuses": {
     "working": 10,
-    "blocked": 3,
-    "failed": 1,
+    "blocked": 4,
     "empty": 1,
     "quiet": 1
   },
@@ -43,17 +42,17 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 7,
+      "kept": 5,
       "error": null
     },
     {
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
-      "status": "failed",
+      "status": "blocked",
       "ok": false,
       "count": 0,
       "kept": 0,
-      "error": "fetch failed"
+      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
     },
     {
       "id": "uxbridge-library",
@@ -70,7 +69,7 @@
       "status": "working",
       "ok": true,
       "count": 42,
-      "kept": 15,
+      "kept": 14,
       "error": null
     },
     {
@@ -79,7 +78,7 @@
       "status": "working",
       "ok": true,
       "count": 28,
-      "kept": 2,
+      "kept": 1,
       "error": null
     },
     {

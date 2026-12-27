@@ -3,178 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-26T13:16:08.272Z by tools/fetch-events.mjs
-// Sources: Township of Uxbridge, Brock Township Public Library, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
+// Generated 2026-12-27T13:27:50.594Z by tools/fetch-events.mjs
+// Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-brock-library-guide-2026-12-19-oGS7BJwoFS",
-    "title": "A Cozy Cookie Storytime",
-    "date": "2026-12-19",
-    "time": "10:00am – 11:00am",
-    "location": "Cannington Branch (Timothy Findley), Brock Township Public Library, 38 Laidlaw St S, Cannington",
-    "description": "Holiday stories, cookie decorating and a salt dough ornament. Registration required. From the Brock Township Public Library program guide; details from the branch (canningtonbranch@brocklibraries.ca, 705-432-2867).",
-    "category": "Learning",
-    "tags": [
-      "Registration required"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-19-RS99SU3yHQ",
-    "title": "Adventures with Santa at Willowtree Farm",
-    "date": "2026-12-19",
-    "time": "10:00am, runs to Dec 20",
-    "location": "Willowtree Farm, 975 Durham Regional Road 21 Port Perry, ON, L9L 1B5",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/willowtree-santa-adventure-2-9wp7c",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
-  {
-    "id": "imp-scugog-library-2026-12-19-grXvQZ36K9",
-    "title": "All Ages Family Fun Saturday",
-    "date": "2026-12-19",
-    "time": "10:30am – 12:00pm",
-    "location": "Scugog Memorial Public Library, 231 Water St, Port Perry",
-    "description": "Crafts, stories and songs for children with their parents or caregivers. Free, drop-in, no registration required. From the Scugog Memorial Public Library What's On newsletter, December 2026; details from the Information Desk (905-985-7686 x1010).",
-    "category": "Learning",
-    "tags": [
-      "Free",
-      "Family-friendly",
-      "Kids",
-      "Drop-in"
-    ],
-    "url": "https://www.scugoglibrary.ca/whats-on/newsletter/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "scugog-library",
-      "name": "Scugog Memorial Public Library",
-      "page": "https://www.scugoglibrary.ca/whats-on/newsletter/"
-    }
-  },
-  {
-    "id": "imp-town-hall-1873-2026-12-19-CqmUaHJELj",
-    "title": "An Elvis Christmas",
-    "date": "2026-12-19",
-    "time": "7:30pm",
-    "location": "Town Hall 1873 Theatre, Port Perry",
-    "description": "Presented by Angel Wing Productions at Town Hall 1873 Theatre. Listing from Town Hall 1873; tickets and full details from their box office (905-985-8181).",
-    "category": "Arts & culture",
-    "tags": [],
-    "url": "https://app.arts-people.com/?show=351152",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "town-hall-1873",
-      "name": "Town Hall 1873",
-      "page": "https://app.arts-people.com/index.php?ticketing=townh"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-19-Yr3l3YFgyV",
-    "title": "Blue Christmas: Cards for First Responders",
-    "date": "2026-12-19",
-    "time": "10:00am – 2:00pm",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Make holiday cards to thank local police, firefighters, paramedics and dispatchers. Drop-in, all ages. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Learning",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-brock-library-guide-2026-12-19-XnYK-aRjI_",
-    "title": "BYOB: Bring Your Own Book",
-    "date": "2026-12-19",
-    "time": "10:00am – 11:00am",
-    "location": "Sunderland Branch, Brock Township Public Library, 41 Albert St S, Sunderland",
-    "description": "Share what you're reading and help pick the 2027 book club books. Drop-in. From the Brock Township Public Library program guide; details from the branch (sunderlandbranch@brocklibraries.ca, 705-357-3109).",
-    "category": "Arts & culture",
-    "tags": [
-      "Drop-in"
-    ],
-    "url": "https://brocklibraries.ca/download-our-november-december-program-guide/",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "brock-library-guide",
-      "name": "Brock Township Public Library",
-      "page": "https://brocklibraries.ca/download-our-november-december-program-guide/"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-12-19-Nfgc6BgsuO",
-    "title": "Santa Swim at Uxpool",
-    "date": "2026-12-19",
-    "time": "10:30am – 12:00pm",
-    "location": "1 Parkside Drive, Uxbridge",
-    "description": "There's a festive family swim coming up at Uxpool this season! Make a splash with some holiday fun on Saturday, December 19 from 10:30 a.m. to 12:00 p.m. Enjoy holiday music, a visit from Mr. and Mrs. Claus, a candy cane treat and a craft to take home! Regular admission rates and pool rules apply.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-uxbridge-cosmos-2026-12-19-3yEU8r2Raa",
-    "title": "Uxbridge Arena Themed Skate - Winter Wonderland",
-    "date": "2026-12-19",
-    "time": "7:00pm – 8:00pm",
-    "location": "Uxbridge Arena, 291 Brock Street West Uxbridge, Ontario, L9P 1G1",
-    "description": "",
-    "category": "Sports & rec",
-    "tags": [],
-    "url": "https://www.thecosmos.ca/events/uxbridge-arena-themed-skate-movie-magic-3dj62-dct8n-s3sre-fl4yr",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-cosmos",
-      "name": "The Uxbridge Cosmos",
-      "page": "https://www.thecosmos.ca/events"
-    }
-  },
   {
     "id": "imp-uxbridge-township-2026-12-21-L-8nV_ykA8",
     "title": "Indoor Walking Trail",
@@ -955,6 +789,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-onstage-uxbridge-2027-01-21-GzHeTNFwRr",
+    "title": "Clue",
+    "date": "2027-01-21",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "Opening Night!",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
     "id": "imp-sideroads-of-scugog-2027-01-21-_rImiQnzRf",
     "title": "THURSDAYS - Small Town Open Mic at Old Flame Brewery",
     "date": "2027-01-21",
@@ -971,6 +824,25 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-22-MzMhf9Z9nP",
+    "title": "Clue",
+    "date": "2027-01-22",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-2/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -993,6 +865,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-onstage-uxbridge-2027-01-23-QtOcj7U5xi",
+    "title": "Clue",
+    "date": "2027-01-23",
+    "time": "2:00pm – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-3/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-23-MgvQzfsc7W",
+    "title": "Clue",
+    "date": "2027-01-23",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-5/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
     "id": "imp-sideroads-of-scugog-2027-01-23-EUraugBujD",
     "title": "Dry Felting Workshop - Animal & Pet Portrait at META4 Gallery",
     "date": "2027-01-23",
@@ -1009,6 +919,25 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-24-ivSfEjD1_X",
+    "title": "Clue",
+    "date": "2027-01-24",
+    "time": "2:00pm – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-4/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -1113,6 +1042,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-onstage-uxbridge-2027-01-28-5EfegpwsFo",
+    "title": "Clue",
+    "date": "2027-01-28",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-6/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-29-m-kcH2pq63",
+    "title": "Clue",
+    "date": "2027-01-29",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-10/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
     "id": "imp-theatre-on-the-ridge-2027-01-29-M49EVF_qGZ",
     "title": "Moving Well",
     "date": "2027-01-29",
@@ -1129,6 +1096,44 @@ window.NDC.data.eventsImported =
       "id": "theatre-on-the-ridge",
       "name": "Theatre on the Ridge",
       "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-30-_j37Nr1x3C",
+    "title": "Clue",
+    "date": "2027-01-30",
+    "time": "2:00am – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-8/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-30-e39QmhXzaz",
+    "title": "Clue",
+    "date": "2027-01-30",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-9/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -1703,6 +1708,25 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-04-01--ANmd0yl_q",
+    "title": "Rock of Ages",
+    "date": "2027-04-01",
+    "time": "7:30pm – 10:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "Opening Night!",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/rock-of-ages/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {

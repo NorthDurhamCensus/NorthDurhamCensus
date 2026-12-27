@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-26T13:16:08.272Z",
-  "kept": 89,
+  "at": "2026-12-27T13:27:50.594Z",
+  "kept": 91,
   "duplicates": 5,
   "statuses": {
-    "working": 10,
-    "blocked": 4,
-    "empty": 1,
-    "quiet": 1
+    "working": 9,
+    "blocked": 1,
+    "empty": 2,
+    "quiet": 4
   },
   "sources": [
     {
@@ -15,7 +15,7 @@
       "status": "working",
       "ok": true,
       "count": 385,
-      "kept": 36,
+      "kept": 35,
       "error": null
     },
     {
@@ -30,11 +30,11 @@
     {
       "id": "brock-libraries",
       "name": "Brock Township Public Library",
-      "status": "blocked",
-      "ok": false,
+      "status": "empty",
+      "ok": true,
       "count": 0,
       "kept": 0,
-      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
+      "error": null
     },
     {
       "id": "brock-library-guide",
@@ -42,17 +42,17 @@
       "status": "working",
       "ok": true,
       "count": 69,
-      "kept": 5,
+      "kept": 2,
       "error": null
     },
     {
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
-      "status": "blocked",
-      "ok": false,
-      "count": 0,
-      "kept": 0,
-      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
+      "status": "working",
+      "ok": true,
+      "count": 10,
+      "kept": 10,
+      "error": null
     },
     {
       "id": "uxbridge-library",
@@ -69,16 +69,16 @@
       "status": "working",
       "ok": true,
       "count": 42,
-      "kept": 14,
+      "kept": 13,
       "error": null
     },
     {
       "id": "scugog-library",
       "name": "Scugog Memorial Public Library",
-      "status": "working",
+      "status": "quiet",
       "ok": true,
       "count": 28,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -87,26 +87,26 @@
       "status": "working",
       "ok": true,
       "count": 17,
-      "kept": 16,
+      "kept": 15,
       "error": null
     },
     {
       "id": "uxbridge-cosmos",
       "name": "The Uxbridge Cosmos",
-      "status": "working",
+      "status": "quiet",
       "ok": true,
       "count": 30,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
       "id": "lsrca",
       "name": "Lake Simcoe Region Conservation Authority",
-      "status": "blocked",
-      "ok": false,
-      "count": 0,
+      "status": "quiet",
+      "ok": true,
+      "count": 10,
       "kept": 0,
-      "error": "blocked by the website's SiteGround bot protection — ask them to allow the importer (see tools/feed-request-letter.md)"
+      "error": null
     },
     {
       "id": "oak-ridges-trail",

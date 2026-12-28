@@ -1,11 +1,12 @@
 {
-  "at": "2026-12-27T13:27:50.594Z",
-  "kept": 91,
+  "at": "2026-12-28T16:49:53.406Z",
+  "kept": 81,
   "duplicates": 5,
   "statuses": {
-    "working": 9,
+    "working": 8,
     "blocked": 1,
     "empty": 2,
+    "failed": 1,
     "quiet": 4
   },
   "sources": [
@@ -48,11 +49,11 @@
     {
       "id": "onstage-uxbridge",
       "name": "OnStage Uxbridge",
-      "status": "working",
-      "ok": true,
-      "count": 10,
-      "kept": 10,
-      "error": null
+      "status": "failed",
+      "ok": false,
+      "count": 0,
+      "kept": 0,
+      "error": "fetch failed"
     },
     {
       "id": "uxbridge-library",
@@ -113,10 +114,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "kept": 2,
       "error": null,
-      "filtered": 4
+      "filtered": 5
     },
     {
       "id": "ontario-conservation-areas",

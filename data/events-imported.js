@@ -3,34 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-28T16:49:53.406Z by tools/fetch-events.mjs
-// Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
+// Generated 2026-12-29T15:07:32.898Z by tools/fetch-events.mjs
+// Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-township-2026-12-21-L-8nV_ykA8",
-    "title": "Indoor Walking Trail",
-    "date": "2026-12-21",
-    "time": "6:00pm – 8:00pm",
-    "location": "Uxbridge Secondary School (127 Planks Lane)",
-    "description": "Looking for a fun way to stay active this fall and winter? Join fellow community members on the Indoor Walking Trail! Stay warm while getting your steps in, meeting new people, and enjoying some light exercise. Everyone is welcome, and all ages are invited to participate! $40 membership fee or $5 drop-in fee.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
   {
     "id": "imp-brock-library-guide-2026-12-22-eQtmU1-u-6",
     "title": "Drop-in Genealogy Workshop",
@@ -408,6 +386,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-oak-ridges-trail-2027-01-03-RVIYO-VrMZ",
+    "title": "Uxbridge - Brock Tract (Brock Rd.) moderate, Amir Alemohammad (Sun, January 03, 2027)",
+    "date": "2027-01-03",
+    "time": "8:30am",
+    "location": "",
+    "description": "Members and non-members welcome. ORTA Map 5; 14-15 km; moderate; 4 hours; end by 12:30 noon. Loop hike through Brock Tract. Hilly. Boots mandatory, poles recommended, bring 2 litres of water and snacks ,dress according to weather conditions. Amir is leading this hike for the Toronto Bruce Trail and ORTA members and non-members are welcome. Meet at the Brock Tract parking lot on the east side of…",
+    "category": "Outdoors",
+    "tags": [],
+    "url": "https://members.oakridgestrail.org/event-6976442",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "oak-ridges-trail",
+      "name": "Oak Ridges Trail Association",
+      "page": "https://www.oakridgestrail.org/hikes/"
+    }
+  },
+  {
     "id": "imp-uxbridge-township-2027-01-04-f2734LpPQU",
     "title": "Indoor Walking Trail",
     "date": "2027-01-04",
@@ -612,6 +609,27 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-oak-ridges-trail-2027-01-13-kbg9DLTuHO",
+    "title": "Uxbridge - Glen Major (Conc. 6 - aggregate pit) fast, Teri Tworzyanski (Wed, January 13, 2027)",
+    "date": "2027-01-13",
+    "time": "9:30am",
+    "location": "",
+    "description": "Members only hike. Pre-registration mandatory. ORTA Map 5; 15+ km; 4+hrs; Fast pace. The actual distance and duration will be dependent upon trail and weather conditions. Please come prepared with ample water, snacks and lunch. Poles are recommended and icers and/or snowshoes should always be on-hand this time of year. Come out to explore this area of rolling hills. Formerly the site of a large…",
+    "category": "Food & farms",
+    "tags": [
+      "Registration required"
+    ],
+    "url": "https://members.oakridgestrail.org/event-6976291",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "oak-ridges-trail",
+      "name": "Oak Ridges Trail Association",
+      "page": "https://www.oakridgestrail.org/hikes/"
+    }
+  },
+  {
     "id": "imp-sideroads-of-scugog-2027-01-13-WjmFoqHjQI",
     "title": "WEDNESDAYS - Trivia Night at Old Flame Brewery",
     "date": "2027-01-13",
@@ -789,6 +807,25 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-onstage-uxbridge-2027-01-21-GzHeTNFwRr",
+    "title": "Clue",
+    "date": "2027-01-21",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "Opening Night!",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
     "id": "imp-sideroads-of-scugog-2027-01-21-_rImiQnzRf",
     "title": "THURSDAYS - Small Town Open Mic at Old Flame Brewery",
     "date": "2027-01-21",
@@ -805,6 +842,25 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-22-MzMhf9Z9nP",
+    "title": "Clue",
+    "date": "2027-01-22",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-2/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -827,6 +883,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-onstage-uxbridge-2027-01-23-QtOcj7U5xi",
+    "title": "Clue",
+    "date": "2027-01-23",
+    "time": "2:00pm – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-3/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-23-MgvQzfsc7W",
+    "title": "Clue",
+    "date": "2027-01-23",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-5/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
     "id": "imp-sideroads-of-scugog-2027-01-23-EUraugBujD",
     "title": "Dry Felting Workshop - Animal & Pet Portrait at META4 Gallery",
     "date": "2027-01-23",
@@ -843,6 +937,25 @@ window.NDC.data.eventsImported =
       "id": "sideroads-of-scugog",
       "name": "Sideroads of Scugog",
       "page": "https://www.sideroadsofscugog.ca/events"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-24-ivSfEjD1_X",
+    "title": "Clue",
+    "date": "2027-01-24",
+    "time": "2:00pm – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-4/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -947,6 +1060,44 @@ window.NDC.data.eventsImported =
     }
   },
   {
+    "id": "imp-onstage-uxbridge-2027-01-28-5EfegpwsFo",
+    "title": "Clue",
+    "date": "2027-01-28",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-6/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-29-m-kcH2pq63",
+    "title": "Clue",
+    "date": "2027-01-29",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-10/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
     "id": "imp-theatre-on-the-ridge-2027-01-29-M49EVF_qGZ",
     "title": "Moving Well",
     "date": "2027-01-29",
@@ -963,6 +1114,44 @@ window.NDC.data.eventsImported =
       "id": "theatre-on-the-ridge",
       "name": "Theatre on the Ridge",
       "page": "https://theatreontheridge.ca/events/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-30-_j37Nr1x3C",
+    "title": "Clue",
+    "date": "2027-01-30",
+    "time": "2:00am – 4:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-8/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-01-30-e39QmhXzaz",
+    "title": "Clue",
+    "date": "2027-01-30",
+    "time": "7:30pm – 9:30pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/clue-9/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {
@@ -1537,6 +1726,25 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-onstage-uxbridge-2027-04-01--ANmd0yl_q",
+    "title": "Rock of Ages",
+    "date": "2027-04-01",
+    "time": "7:30pm – 10:00pm",
+    "location": "Uxbridge Music Hall, 16 Main St S, Uxbridge",
+    "description": "Opening Night!",
+    "category": "Arts & culture",
+    "tags": [],
+    "url": "https://onstageuxbridge.com/event/rock-of-ages/",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "onstage-uxbridge",
+      "name": "OnStage Uxbridge",
+      "page": "https://onstageuxbridge.com/events/list/"
     }
   },
   {

@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-29T15:07:32.898Z",
-  "kept": 92,
+  "at": "2026-12-30T14:27:18.910Z",
+  "kept": 90,
   "duplicates": 5,
   "statuses": {
-    "working": 9,
+    "working": 8,
     "blocked": 1,
     "empty": 2,
-    "quiet": 4
+    "quiet": 5
   },
   "sources": [
     {
@@ -39,10 +39,10 @@
     {
       "id": "brock-library-guide",
       "name": "Brock Township Public Library",
-      "status": "working",
+      "status": "quiet",
       "ok": true,
       "count": 69,
-      "kept": 2,
+      "kept": 0,
       "error": null
     },
     {
@@ -113,10 +113,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 10,
+      "count": 12,
       "kept": 4,
       "error": null,
-      "filtered": 6
+      "filtered": 8
     },
     {
       "id": "ontario-conservation-areas",

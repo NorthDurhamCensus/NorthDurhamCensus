@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-30T14:27:18.910Z",
-  "kept": 90,
+  "at": "2026-12-31T14:39:00.379Z",
+  "kept": 87,
   "duplicates": 5,
   "statuses": {
     "working": 8,
@@ -15,7 +15,7 @@
       "status": "working",
       "ok": true,
       "count": 385,
-      "kept": 34,
+      "kept": 32,
       "error": null
     },
     {
@@ -68,8 +68,8 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 42,
-      "kept": 13,
+      "count": 41,
+      "kept": 12,
       "error": null
     },
     {

@@ -3,72 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-30T14:27:18.910Z by tools/fetch-events.mjs
+// Generated 2026-12-31T14:39:00.379Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-uxbridge-township-2026-12-23-52BYaJH2h9",
-    "title": "Christmas in North Durham, free Christmas services in Leaskdale",
-    "date": "2026-12-23",
-    "time": "3:00pm, runs to Dec 24",
-    "location": "12251 Regional Road #1, Leaskdale",
-    "description": "Christmas in North Durham, free Christmas services at St. Paul's Leaskdale. Wednesday, December 23 at 4:30 pm and 6:00 pm. Thursday, December 24 (Christmas Eve) at 3:00 pm, 4:30 pm, and 6:00 pm. Each service is about 45 minutes, and doors open 20 minutes before. Reserve your free seats and find details at northdurham.christmas",
-    "category": "Community",
-    "tags": [],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-uxbridge-township-2026-12-23-jqR6eV8P6M",
-    "title": "Indoor Walking Trail",
-    "date": "2026-12-23",
-    "time": "6:00pm – 8:00pm",
-    "location": "Uxbridge Secondary School (127 Planks Lane)",
-    "description": "Looking for a fun way to stay active this fall and winter? Join fellow community members on the Indoor Walking Trail! Stay warm while getting your steps in, meeting new people, and enjoying some light exercise. Everyone is welcome, and all ages are invited to participate! $40 membership fee or $5 drop-in fee.",
-    "category": "Sports & rec",
-    "tags": [
-      "Family-friendly",
-      "Drop-in"
-    ],
-    "url": "https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "uxbridge-township",
-      "name": "Township of Uxbridge",
-      "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
-    }
-  },
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-23-qloy5zeuoq",
-    "title": "Trivia Night at Old Flame Brewery",
-    "date": "2026-12-23",
-    "time": "6:30pm – 7:30pm",
-    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/old-flame-trivia-6",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
   {
     "id": "imp-sideroads-of-scugog-2026-12-24-GLrgn5HNBw",
     "title": "Small Town Open Mic at Old Flame Brewery",

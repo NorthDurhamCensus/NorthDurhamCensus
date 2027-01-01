@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-31T14:39:00.379Z",
-  "kept": 87,
+  "at": "2027-01-01T15:02:59.113Z",
+  "kept": 86,
   "duplicates": 5,
   "statuses": {
     "working": 8,
@@ -68,8 +68,8 @@
       "name": "Sideroads of Scugog",
       "status": "working",
       "ok": true,
-      "count": 41,
-      "kept": 12,
+      "count": 40,
+      "kept": 11,
       "error": null
     },
     {
@@ -113,10 +113,10 @@
       "name": "Oak Ridges Trail Association",
       "status": "working",
       "ok": true,
-      "count": 12,
+      "count": 14,
       "kept": 4,
       "error": null,
-      "filtered": 8
+      "filtered": 10
     },
     {
       "id": "ontario-conservation-areas",

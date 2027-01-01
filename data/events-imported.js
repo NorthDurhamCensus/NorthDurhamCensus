@@ -3,31 +3,12 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2026-12-31T14:39:00.379Z by tools/fetch-events.mjs
+// Generated 2027-01-01T15:02:59.113Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
 window.NDC.data.eventsImported =
 [
-  {
-    "id": "imp-sideroads-of-scugog-2026-12-24-GLrgn5HNBw",
-    "title": "Small Town Open Mic at Old Flame Brewery",
-    "date": "2026-12-24",
-    "time": "7:00pm – 10:00pm",
-    "location": "Old Flame Brewery, 135 Perry Street Port Perry, ON, L9L 1B8",
-    "description": "",
-    "category": "Food & farms",
-    "tags": [],
-    "url": "https://www.sideroadsofscugog.ca/events/sca-open-mic-1",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "sideroads-of-scugog",
-      "name": "Sideroads of Scugog",
-      "page": "https://www.sideroadsofscugog.ca/events"
-    }
-  },
   {
     "id": "imp-town-hall-1873-2026-12-27-4pEK-SCgkm",
     "title": "Snow White the Panto",

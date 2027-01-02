@@ -3,7 +3,7 @@
 // GENERATED FILE. Do not edit by hand: it is overwritten every time the
 // importer runs. Hand-verified events are added on the site (Submit an Event).
 //
-// Generated 2027-01-01T15:02:59.113Z by tools/fetch-events.mjs
+// Generated 2027-01-02T13:49:56.879Z by tools/fetch-events.mjs
 // Sources: Township of Uxbridge, Brock Township Public Library, Brock Township Public Library, OnStage Uxbridge, Uxbridge Public Library, Sideroads of Scugog, Scugog Memorial Public Library, Town Hall 1873, The Uxbridge Cosmos, Lake Simcoe Region Conservation Authority, Oak Ridges Trail Association, Ontario Conservation Areas, Theatre on the Ridge, Lake Scugog Historical Society, Beaverton Town Hall Players
 
 window.NDC = window.NDC || {}; window.NDC.data = window.NDC.data || {};
@@ -241,27 +241,6 @@ window.NDC.data.eventsImported =
       "id": "town-hall-1873",
       "name": "Town Hall 1873",
       "page": "https://app.arts-people.com/index.php?ticketing=townh"
-    }
-  },
-  {
-    "id": "imp-oak-ridges-trail-2027-01-01-IJKejDY9sg",
-    "title": "Uxbridge - Wilder & Walker, Mod-Fast, Sheila King (Fri, January 01, 2027)",
-    "date": "2027-01-01",
-    "time": "9:30am",
-    "location": "",
-    "description": "Members only, and their guests are welcome. Pre-registration is mandatory. Registering guests online can be tricky. Please contact the hike leader to secure a spot for your guest(s). New members are also asked to contact the hike leader by noon the day prior to determine if the hike is suitable for them. ORTA Map 5; ~10km; 2.5+ hrs; 4.5 - 5k/hr. Pace, distance and duration may be adjusted…",
-    "category": "Sports & rec",
-    "tags": [
-      "Registration required"
-    ],
-    "url": "https://members.oakridgestrail.org/event-6953845",
-    "recurring": "",
-    "contact": "",
-    "imported": true,
-    "source": {
-      "id": "oak-ridges-trail",
-      "name": "Oak Ridges Trail Association",
-      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {
@@ -1155,6 +1134,27 @@ window.NDC.data.eventsImported =
       "id": "uxbridge-township",
       "name": "Township of Uxbridge",
       "page": "https://www.uxbridge.ca/explore-and-play/events/events-calendar"
+    }
+  },
+  {
+    "id": "imp-oak-ridges-trail-2027-02-03-YlCYDL8zBH",
+    "title": "Uxbridge - Wilder & Walker (Brock Rd.), Mod - fast, Bob Comfort (Wed, February 03, 2027)",
+    "date": "2027-02-03",
+    "time": "9:30am",
+    "location": "",
+    "description": "Members only hike. Pre-registration mandatory. ORTA Map 5; 12-16km; 4+ hrs.; depending on conditions, moderate to fast pace; hilly! Arrive at 9:15 am for a 9:30 am start. Loop through Wilder and Walker forest tracts. Be prepared for winter conditions. Have snowshoes/icers available. Meet in the Pleasure Valley Pathways parking lot on the east side of Brock Rd., 3.2 km north of the…",
+    "category": "Outdoors",
+    "tags": [
+      "Registration required"
+    ],
+    "url": "https://members.oakridgestrail.org/event-6966373",
+    "recurring": "",
+    "contact": "",
+    "imported": true,
+    "source": {
+      "id": "oak-ridges-trail",
+      "name": "Oak Ridges Trail Association",
+      "page": "https://www.oakridgestrail.org/hikes/"
     }
   },
   {
